@@ -155,6 +155,39 @@ section.sys{padding:0;font-family:Inter,sans-serif;font-size:16px;line-height:1.
 
 .va svg .vbg{fill:#F8FAFC;stroke:#E2E8F0}.va svg .vbar{fill:#E5E7EB}.va svg .d1{fill:#F87171}.va svg .d2{fill:#FBBF24}.va svg .d3{fill:#34D399}.va svg .vurl{fill:#FFFFFF}.va svg .vurlt{fill:#6B7280;font-size:11px;text-anchor:middle}.va svg .vsp{fill:#FEF0C7}.va svg .vspt{fill:#93370D;font-size:11px;font-weight:600;text-anchor:middle}.va svg .dk{fill:#111111}.va svg .dkt{fill:#D1D5DB;font-size:12px;font-weight:600;letter-spacing:0.08em}.va svg .eyb{fill:#B7791F;font-size:11px;font-weight:700;letter-spacing:0.12em}.va svg .bh{fill:#111827;font-size:24px;font-weight:800}.va svg .sc1{fill:#B7791F}.va svg .sc0{fill:#FFFFFF;stroke:#9CA3AF}.va svg .scn{font-size:11px;font-weight:700;fill:#111827}.va svg .stl{fill:#374151;font-size:12px;font-weight:600}.va svg .pn,.va svg .pn2{fill:#FFFFFF;stroke:#E5E7EB}.va svg .ph{fill:#111827;font-size:16px;font-weight:700}.va svg .ph2{fill:#111827;font-size:14px;font-weight:700}.va svg .ps,.va svg .ps2{fill:#6B7280;font-size:11.5px}.va svg .tg1{fill:#123A40}.va svg .tg1t{fill:#FFFFFF;font-size:13px;font-weight:600}.va svg .tg0{fill:#FFFFFF;stroke:#D1D5DB}.va svg .tg0t{fill:#111827;font-size:13px;font-weight:600}.va svg .lb{fill:#374151;font-size:11px;font-weight:600}.va svg .sel{fill:#FFFFFF;stroke:#D1D5DB}.va svg .selt{fill:#111827;font-size:12px}.va svg .szb{fill:#ECFDF5}.va svg .szt{fill:#047857;font-size:10.5px;font-weight:600}.va svg .sv1{fill:#FFFBEB;stroke:#F59E0B}.va svg .sv0{fill:#FFFFFF;stroke:#E5E7EB}.va svg .cb1{fill:#B7791F}.va svg .cb0{fill:#FFFFFF;stroke:#9CA3AF}.va svg .cbt{fill:#FFFFFF;font-size:10px;font-weight:700}.va svg .svn{fill:#111827;font-size:12px;font-weight:600}.va svg .svp{fill:#111827;font-size:12px;font-weight:700}.va svg .svx{fill:#047857;font-size:10.5px;font-style:italic}.va svg .sm{fill:#111111}.va svg .smh{fill:#FFFFFF;font-size:15px;font-weight:700}.va svg .smk{fill:#D1D5DB;font-size:11.5px}.va svg .smv{fill:#FFFFFF;font-size:11.5px;font-weight:600}.va svg .sml{stroke:#374151}.va svg .sme{fill:#F59E0B;font-size:10px;font-weight:700;letter-spacing:0.1em}.va svg .smt{fill:#F59E0B;font-size:22px;font-weight:800}.va svg .smf{fill:#9CA3AF;font-size:10px}.va svg .cta{fill:#B7791F}.va svg .ctat{fill:#FFFFFF;font-size:13px;font-weight:700}.va svg .ap{fill:#111111}.va svg .aph{fill:#FFFFFF;font-size:15px;font-weight:800}.va svg .tb1{fill:#F59E0B}.va svg .tb1t{fill:#111111;font-size:12px;font-weight:700}.va svg .tb0t{fill:#D1D5DB;font-size:12px}.va svg .kp{fill:#FFFFFF;stroke:#E5E7EB}.va svg .kpk{fill:#6B7280;font-size:11.5px}.va svg .kpv{fill:#111827;font-size:22px;font-weight:800}.va svg .qc{fill:#F1F5F9}.va svg .qch{fill:#111827;font-size:13px;font-weight:700}.va svg .qk{fill:#FFFFFF;stroke:#E5E7EB}.va svg .qn{fill:#111827;font-size:12.5px;font-weight:700}.va svg .qt{fill:#6B7280;font-size:11px}.va svg .qs{fill:#4B5563;font-size:11px}.va svg .pp{fill:#DCFCE7}.va svg .ppt{fill:#15803D;font-size:10px;font-weight:700}.va svg .pu{fill:#FEE2E2}.va svg .put{fill:#B91C1C;font-size:10px;font-weight:700}.va svg .mv{fill:#111111}.va svg .mvt{fill:#FFFFFF;font-size:10.5px;font-weight:600}.va svg .bar{fill:#F59E0B}.va svg .trk{fill:#F1F5F9}.va svg .ax{fill:#6B7280;font-size:11px}.va svg .bv{fill:#374151;font-size:10px;font-weight:600}.va svg .sml2{stroke:#F1F5F9}.va-frame{overflow-x:auto;border-radius:12px;box-shadow:0 20px 50px rgba(11,18,32,0.10)}.va-frame svg{min-width:640px}
 
+
+/* mobile polish */
+.review-m{display:none}
+.sys [style*="grid"]>*,.sys [style*="flex"]>*{min-width:0}
+.gh,.gh-frame,.gh-wf,.va,.va-frame,.pm-card,.pm-scroll{max-width:100%;min-width:0}
+body{overflow-x:clip}
+@media (max-width:960px){.stats .stat:last-child{grid-column:1/-1}}
+@media (max-width:600px){
+  .wrap{padding:0 18px}
+  .nav{height:60px}
+  .nav .ec-btn{padding:8px 12px;font-size:13px}
+  .hero{padding:28px 0 20px}
+  .hero-grid{gap:28px}
+  .hero h1{font-size:33px;margin:10px 0 14px}
+  .hero p.lead{font-size:16.5px}
+  .hero .ctas,.contact .ctas{flex-direction:column}
+  .hero .ctas .ec-btn,.contact .ctas .ec-btn{width:100%;text-align:center}
+  .photo{max-width:280px;margin:0 auto}
+  .photo::after{inset:12px -12px -12px 12px}
+  .stats{gap:12px;margin-top:32px}
+  .stat{padding:16px}
+  .stat b{font-size:26px}
+  #about h2{font-size:28px!important;margin:6px 0 16px!important}
+  .about-grid{gap:20px}
+  .quote{font-size:18px}
+  .ec-card{padding:20px}
+  .section-head{margin-bottom:20px}
+  .section-head h2,.contact h2{font-size:28px}
+  .role{padding-left:26px}
+  .review-img{display:none}
+  .review-m{display:block}
+  body{font-size:16px}
+}
 </style>
 </head>
 <body>
@@ -1224,9 +1257,10 @@ section.sys{padding:0;font-family:Inter,sans-serif;font-size:16px;line-height:1.
         </div>
         <div style="padding:22px 28px"><h3>Client testimonial from Ben</h3><p>Hear from someone I've worked with.</p></div>
       </div>
-      <div class="ec-card" style="padding:16px">
+      <div class="ec-card review-img" style="padding:16px">
         <img src="/1795971951824_image.png" alt="Employer review from Chad O.: My experience working with Eugene was excellent. He brings a tremendous amount of experience and knowledge in the realm of business operations, efficiency, and project management. He was able to take my mess of a marketing agency and organize it in a way that makes it more efficient and effective. Aside from his business and work skills, he is also genuine, honest, and trustworthy. I give him my highest recommendation." loading="lazy" style="width:100%;height:auto;display:block;border-radius:12px">
       </div>
+      <div class="ec-card review-m"><div class="eyebrow">Employer review</div><p style="margin:10px 0 12px;color:#1F2937">"My experience working with Eugene was excellent. He brings a tremendous amount of experience and knowledge in the realm of business operations, efficiency, and project management. He was able to take my mess of a marketing agency and organize it in a way that makes it more efficient and effective. Aside from his business and work skills, he is also genuine, honest, and trustworthy. I give him my highest recommendation."</p><b style="color:#0B1220">Chad O.</b> <span style="color:#4B5563;font-size:14px">· April 2025</span></div>
   </div>
 </section>
 
