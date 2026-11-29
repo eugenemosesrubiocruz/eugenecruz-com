@@ -1,1 +1,442 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Eugene Cruz</title><meta http-equiv="refresh" content="0; url=/systems/"><link rel="canonical" href="https://eugenecruz.com/systems/"></head><body><a href="/systems/">Continue to eugenecruz.com/systems</a></body></html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eugene Cruz – Operations Leader &amp; COO</title>
+<meta name="description" content="Eugene Cruz is an operations leader with 11 years of experience running teams, building systems and taking day-to-day operations off business owners' plates.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#0B1220; --ink:#1F2937; --muted:#4B5563; --line:#E5E7EB;
+  --red:#D52B1E; --red-soft:#FDECEA; --blue:#1D4ED8; --bg:#FFFFFF; --tint:#F7F8FA;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,sans-serif;font-size:17px;line-height:1.6}
+h1,h2,h3{font-family:'Plus Jakarta Sans',Inter,sans-serif;letter-spacing:-0.02em;color:var(--navy);margin:0}
+a{color:var(--navy)} a:hover{color:var(--red)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--red)}
+.btn{display:inline-block;padding:13px 22px;border-radius:10px;font-weight:600;font-size:15px;text-decoration:none;transition:transform .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn-red{background:var(--red);color:#fff}.btn-red:hover{color:#fff}
+.btn-blue{background:var(--blue);color:#fff}.btn-blue:hover{color:#fff}
+.btn-ghost{border:1px solid var(--line);color:var(--navy);background:#fff}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px;box-shadow:0 20px 50px rgba(11,18,32,.06)}
+section{padding:88px 0}
+section.tint{background:var(--tint)}
+.section-head{max-width:720px;margin-bottom:40px}
+.section-head h2{font-size:38px;margin-top:8px}
+.section-head p{color:var(--muted);margin:12px 0 0}
+
+/* nav */
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font-family:'Plus Jakarta Sans';font-weight:800;font-size:19px;color:var(--navy);text-decoration:none}
+.logo span{color:var(--red)}
+.nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}
+.nav ul a{text-decoration:none;font-size:14px;font-weight:500}
+.nav .btn{padding:10px 16px;font-size:14px}
+
+/* hero */
+.hero{padding:72px 0 40px}
+.hero-grid{display:grid;grid-template-columns:1.35fr 1fr;gap:56px;align-items:center}
+.hero h1{font-size:54px;line-height:1.08;margin:14px 0 20px}
+.hero p.lead{font-size:19px;color:var(--muted);max-width:600px}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.photo{position:relative}
+.photo::after{content:"";position:absolute;inset:18px -18px -18px 18px;background:var(--red-soft);border-radius:22px;z-index:-1}
+.photo img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:22px;display:block;box-shadow:0 24px 60px rgba(11,18,32,.15)}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:56px}
+.stat{padding:22px}
+.stat b{display:block;font-family:'Plus Jakarta Sans';font-size:32px;color:var(--red);line-height:1.1}
+.stat span{font-size:14px;color:var(--muted)}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.about-grid p{margin:0 0 16px}
+.quote{border-left:4px solid var(--red);padding:6px 0 6px 20px;font-family:'Plus Jakarta Sans';font-size:22px;font-weight:700;color:var(--navy);line-height:1.35}
+
+/* grids */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.card h3{font-size:20px;margin-bottom:8px}
+.card p{margin:0;color:var(--muted);font-size:16px}
+.icon{width:42px;height:42px;border-radius:12px;background:var(--red-soft);color:var(--red);display:grid;place-items:center;font-weight:800;font-family:'Plus Jakarta Sans';margin-bottom:16px}
+
+/* timeline */
+.timeline{position:relative;margin-left:8px}
+.timeline::before{content:"";position:absolute;left:0;top:6px;bottom:6px;width:2px;background:var(--line)}
+.role{position:relative;padding:0 0 34px 34px}
+.role::before{content:"";position:absolute;left:-6px;top:6px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--red)}
+.role .when{font-size:13px;font-weight:600;color:var(--red);letter-spacing:.04em;text-transform:uppercase}
+.role h3{font-size:21px;margin:4px 0 2px}
+.role .org{font-weight:600;color:var(--ink)}
+.role p{margin:8px 0 0;color:var(--muted);max-width:760px}
+
+/* steps */
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.step{padding:24px}
+.step::before{counter-increment:s;content:"0" counter(s);display:block;font-family:'Plus Jakarta Sans';font-weight:800;color:var(--red);font-size:15px;margin-bottom:10px}
+.step h3{font-size:17px}
+.step p{font-size:15px}
+
+/* cases */
+.case .tag{font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--red)}
+.case h3{margin:8px 0 10px}
+.case ul{margin:12px 0 0;padding-left:20px;color:var(--muted);font-size:15.5px}
+.case ul li{margin-bottom:6px}
+.case .result{margin-top:16px;padding:12px 14px;background:var(--tint);border-radius:10px;font-size:15px;color:var(--navy)}
+.case .result b{color:var(--red)}
+
+/* plan */
+.plan .phase{font-family:'Plus Jakarta Sans';font-weight:800;font-size:15px;color:var(--red);margin-bottom:6px}
+
+/* tools */
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chip{padding:9px 14px;border:1px solid var(--line);border-radius:999px;background:#fff;font-size:14.5px;font-weight:500}
+
+/* systems band */
+.band{background:var(--navy);color:#fff;border-radius:24px;padding:48px;display:grid;grid-template-columns:1.4fr 1fr;gap:32px;align-items:center}
+.band h2{color:#fff;font-size:32px}
+.band p{color:#CBD2DC;margin:12px 0 0}
+.band .btn{justify-self:end}
+
+/* proof */
+.proof a.card{text-decoration:none;display:block}
+.proof a.card:hover h3{color:var(--red)}
+
+/* contact */
+.contact{text-align:center}
+.contact h2{font-size:42px}
+.contact p{color:var(--muted);max-width:620px;margin:14px auto 28px}
+.contact .ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+footer{border-top:1px solid var(--line);padding:28px 0;font-size:14px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+
+@media (max-width:960px){
+  .hero-grid,.about-grid,.band{grid-template-columns:1fr}
+  .hero h1{font-size:40px}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .grid3,.steps{grid-template-columns:1fr 1fr}
+  .nav ul{display:none}
+  .band .btn{justify-self:start}
+  .photo{max-width:380px}
+}
+@media (max-width:600px){
+  .grid3,.grid2,.steps{grid-template-columns:1fr}
+  .section-head h2,.contact h2{font-size:30px}
+  section{padding:64px 0}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top">Eugene Cruz<span>.</span></a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#leadership">Leadership</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#results">Results</a></li>
+      <li><a href="/systems/">Systems</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a class="btn btn-red" href="https://wa.me/639774979623">Message me on WhatsApp</a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div>
+        <div class="eyebrow">Operations Leader · COO · Pampanga, PH · US, UK &amp; AU hours</div>
+        <h1>I run the day-to-day so business owners can focus on growth.</h1>
+        <p class="lead">11 years leading operations, from a 200-person BPO floor to remote teams for US, UK and European businesses. I build the team, the systems and the rhythm that keep a business running without the owner chasing every update.</p>
+        <div class="ctas">
+          <a class="btn btn-red" href="https://wa.me/639774979623">Message me on WhatsApp</a>
+          <a class="btn btn-blue" href="https://calendly.com/eugene-econlinesolutions/30min">Book a 30-minute call</a>
+          <a class="btn btn-ghost" href="https://drive.google.com/file/d/1CFic5wlTrBZuzFX2hHF4XeCnqsX_2cQP/view">View my resume</a>
+        </div>
+      </div>
+      <div class="photo">
+        <img src="/systems/465419552_9507130132655341_8268479916171211548_n%201.jpg" alt="Eugene Cruz">
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="card stat"><b>11 yrs</b><span>in operations management, 10 of them on US/UK hours</span></div>
+      <div class="card stat"><b>~200</b><span>people led across HR, recruitment, sales, ops and QA</span></div>
+      <div class="card stat"><b>50+</b><span>people hired and trained in the last 2 years</span></div>
+      <div class="card stat"><b>~80%</b><span>fewer missed and overdue tasks after one system rollout</span></div>
+      <div class="card stat"><b>Six Sigma</b><span>certified, so I fix root causes, not symptoms</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="tint">
+  <div class="wrap about-grid">
+    <div>
+      <div class="eyebrow">About me</div>
+      <h2 style="font-size:38px;margin:8px 0 24px">From coaching one team to running whole operations.</h2>
+      <p class="quote">"I identify the problem, figure out the solution, and take care of it. Then I make sure it doesn't happen again."</p>
+    </div>
+    <div>
+      <p>I started as a Coach at Sitel, leading customer service, billing and tech support teams. Early on I found out that what I enjoy most isn't hitting my own numbers. It's seeing someone on my team finally get it and start winning.</p>
+      <p>That took me to Team Leader at TaskUs, then Team Manager, Training Coordinator and Operations Manager at Majorel, where I handled around 200 people across operations, HR, recruitment, sales and QA.</p>
+      <p>After BPO, I moved into remote leadership for US, UK and European businesses: Operations Manager, Director of Operations, and COO. I've built agency operations from scratch, led sales and delivery teams, and run a 7-figure e-commerce business side by side with its CEO.</p>
+      <p>Today I combine that people side with systems: CRMs, automations, AI agents and custom apps. I map how a business runs first, then fix and automate it.</p>
+    </div>
+  </div>
+</section>
+
+<!-- LEADERSHIP -->
+<section id="leadership">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">What I bring</div>
+      <h2>A right hand who owns the operation</h2>
+      <p>I've held COO, Director of Operations, Operations Manager, Project Manager, HR Manager and Recruitment Manager roles. Here's what that looks like day to day.</p>
+    </div>
+    <div class="grid3">
+      <div class="card"><div class="icon">01</div><h3>Operations leadership</h3><p>I run the daily rhythm: priorities, check-ins, escalations and weekly reviews, so the owner only steps in for the big decisions.</p></div>
+      <div class="card"><div class="icon">02</div><h3>Hiring &amp; team building</h3><p>Job posts, screening, test tasks, interviews and onboarding. I hire for attitude and remote discipline, then train with clear pass/fail standards.</p></div>
+      <div class="card"><div class="icon">03</div><h3>Coaching &amp; accountability</h3><p>Data first, then a 1-on-1. I find out if it's skill, knowledge or will, set a SMART plan, follow up weekly and make the hard call when needed.</p></div>
+      <div class="card"><div class="icon">04</div><h3>Systems &amp; SOPs</h3><p>Process maps, SOPs, checklists and one source of truth for every task, so work doesn't depend on someone remembering.</p></div>
+      <div class="card"><div class="icon">05</div><h3>KPIs &amp; reporting</h3><p>Simple weekly scorecards per department, with numbers the owner can trust and act on.</p></div>
+      <div class="card"><div class="icon">06</div><h3>AI &amp; automation</h3><p>GoHighLevel, Zapier, Make, AI agents and custom apps to take repetitive work off the team and speed everything up.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW I WORK -->
+<section class="tint">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">How I work</div>
+      <h2>My approach to any operation</h2>
+    </div>
+    <div class="steps">
+      <div class="card step"><h3>Listen and map</h3><p>Talk to the owner and every team member, then map how work really flows today.</p></div>
+      <div class="card step"><h3>Find the root cause</h3><p>Six Sigma thinking: find why things break before fixing anything.</p></div>
+      <div class="card step"><h3>Set clear owners</h3><p>Every task and department gets an owner, a deadline and a KPI.</p></div>
+      <div class="card step"><h3>Coach the team</h3><p>Train, check, follow up weekly, and hold people accountable fairly.</p></div>
+      <div class="card step"><h3>Automate and repeat</h3><p>Turn what works into SOPs and automations so it keeps working.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Experience</div>
+      <h2>Where I've led</h2>
+    </div>
+    <div class="timeline">
+      <div class="role">
+        <div class="when">2025</div>
+        <h3>Chief Operations Officer</h3>
+        <div class="org">7-figure DTC e-commerce company · Europe (DE, FR, SE, FI)</div>
+        <p>Ran end-to-end operations side by side with the CEO. Rebuilt cross-functional teams across ads, creatives, customer support and fulfillment, made ad and funnel launches faster across four languages, set up KPIs and accountability systems, and was the final escalation point.</p>
+      </div>
+      <div class="role">
+        <div class="when">2024 – 2025</div>
+        <h3>Director &amp; COO</h3>
+        <div class="org">Influecho Media Productions</div>
+        <p>Led podcast producers and the leadership team from concept to distribution. Built systems and teams from the ground up, streamlined workflows, managed clients and oversaw business finances.</p>
+      </div>
+      <div class="role">
+        <div class="when">2022 – 2024</div>
+        <h3>Director of Operations</h3>
+        <div class="org">B23 Media · UK agency serving US real estate clients</div>
+        <p>Led a team of nine across ad management, graphic design, appointment setting and sales closing, with full authority over hiring, coaching and operational decisions. Built handovers, SOPs and weekly KPI reviews that improved client retention.</p>
+      </div>
+      <div class="role">
+        <div class="when">2020 – 2022</div>
+        <h3>Operations Manager</h3>
+        <div class="org">LeadZMan Marketing</div>
+        <p>Streamlined operations across ads, design, appointments and sales. Aligned departments, used data to improve efficiency and client retention, and built scalable systems for growth.</p>
+      </div>
+      <div class="role">
+        <div class="when">2019 – 2020</div>
+        <h3>Operations &amp; Project Manager</h3>
+        <div class="org">Tobi</div>
+        <p>Ran projects end to end, from planning and timelines to delivery and review. Led the SEO team and grew organic traffic through keyword research and on-page work.</p>
+      </div>
+      <div class="role">
+        <div class="when">2017 – 2019</div>
+        <h3>Operations Manager · Training Coordinator · Team Manager</h3>
+        <div class="org">Majorel Philippines</div>
+        <p>Promoted from Team Manager to Training Coordinator within six months, then to Operations Manager. Owned onboarding, training, service delivery, financial performance and cross-department coordination.</p>
+      </div>
+      <div class="role">
+        <div class="when">2015 – 2017</div>
+        <h3>Team Leader</h3>
+        <div class="org">TaskUs Philippines</div>
+        <p>Ranked the site's #2 Team Leader. Handled attendance, corrective actions, root cause analysis and coaching for a remote team.</p>
+      </div>
+      <div class="role">
+        <div class="when">2012 – 2015</div>
+        <h3>Coach</h3>
+        <div class="org">Sitel Philippines</div>
+        <p>Led customer service, billing and tech support teams across three lines of business, handling escalations and Tier 2 work. Awarded Top Coach for data analysis and action planning.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESULTS -->
+<section id="results" class="tint">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Selected results</div>
+      <h2>Problems I've owned and fixed</h2>
+      <p>Client names and internal numbers are kept private. Happy to walk through any of these on a call.</p>
+    </div>
+    <div class="grid2">
+      <div class="card case">
+        <div class="tag">Agency operations · 100+ clients</div>
+        <h3>One intake system for four channels</h3>
+        <p>Client requests came in by email, WhatsApp, Slack and SMS, more than 20 a day, and many were missed. The CEO spent his time chasing updates.</p>
+        <ul>
+          <li>Made one project space the single source of truth</li>
+          <li>Automations turned every message into a task with an owner and due date</li>
+          <li>Daily triage and an end-of-day zero inbox rule</li>
+        </ul>
+        <div class="result"><b>Result:</b> about 80% fewer missed and overdue tasks, and the CEO moved fully onto sales.</div>
+      </div>
+      <div class="card case">
+        <div class="tag">Sales team · US real estate</div>
+        <h3>Appointment-setting and closing team</h3>
+        <p>At B23 Media I led ad managers, designers, appointment setters and closers, with everyone reporting directly to me.</p>
+        <ul>
+          <li>Booking targets and qualifying scripts built into the CRM</li>
+          <li>Weekly KPI reviews to catch problems before clients did</li>
+          <li>Clear handovers between ads, design and sales</li>
+        </ul>
+        <div class="result"><b>Result:</b> better client retention and a team that ran on clear numbers.</div>
+      </div>
+      <div class="card case">
+        <div class="tag">Coaching · Performance</div>
+        <h3>From 1% to 3% conversion in one month</h3>
+        <p>A rep was converting at 1% against a 5% goal. Instead of a warning, I went to the data.</p>
+        <ul>
+          <li>Pulled his KPI trend and sampled his calls</li>
+          <li>Used 5 Whys in a 1-on-1 to find if it was skill, knowledge or will</li>
+          <li>Built a SMART action plan with weekly check-ins</li>
+        </ul>
+        <div class="result"><b>Result:</b> 3% within a month, and what I learned went into new-hire training.</div>
+      </div>
+      <div class="card case">
+        <div class="tag">E-commerce · 4 markets</div>
+        <h3>Faster launches across four languages</h3>
+        <p>A 7-figure DTC business selling in Germany, France, Sweden and Finland needed launches to move faster without breaking.</p>
+        <ul>
+          <li>Restructured teams so ads, creatives, CS and fulfillment had clear owners</li>
+          <li>Standardized the ad and funnel launch workflow per market</li>
+          <li>Set up accountability systems and weekly KPIs</li>
+        </ul>
+        <div class="result"><b>Result:</b> faster, more cost-effective launches and fewer escalations reaching the CEO.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FIRST 90 DAYS -->
+<section>
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Working together</div>
+      <h2>What my first 90 days look like</h2>
+    </div>
+    <div class="grid3 plan">
+      <div class="card"><div class="phase">Days 1–30 · Learn</div><h3>Understand the business</h3><p>1-on-1s with the owner and every team member, learn the services and the numbers, map current processes, and rank the top pain points.</p></div>
+      <div class="card"><div class="phase">Days 31–60 · Build</div><h3>Set the operating rhythm</h3><p>Clear owners, daily check-ins, a weekly scorecard, SOPs for what keeps breaking, and a fix for the biggest bottleneck first.</p></div>
+      <div class="card"><div class="phase">Days 61–90 · Scale</div><h3>Run it without the owner</h3><p>Routine decisions handled by the team, automations in place, and a weekly update the owner can read in five minutes.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- TOOLS -->
+<section class="tint">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Tools</div>
+      <h2>What I use every day</h2>
+    </div>
+    <div class="chips">
+      <span class="chip">GoHighLevel</span><span class="chip">ClickUp</span><span class="chip">Notion</span><span class="chip">Trello</span>
+      <span class="chip">Google Workspace</span><span class="chip">Microsoft 365</span><span class="chip">Slack</span><span class="chip">Zapier</span>
+      <span class="chip">Make</span><span class="chip">Claude</span><span class="chip">ChatGPT</span><span class="chip">Shopify</span>
+      <span class="chip">Funnelish</span><span class="chip">Meta Ads</span><span class="chip">WordPress</span><span class="chip">Vercel</span>
+      <span class="chip">Cloudflare</span><span class="chip">QuickBooks</span><span class="chip">Stripe</span><span class="chip">Wise</span>
+      <span class="chip">Calendly</span><span class="chip">Zoom</span>
+    </div>
+  </div>
+</section>
+
+<!-- SYSTEMS BAND -->
+<section>
+  <div class="wrap">
+    <div class="band">
+      <div>
+        <div class="eyebrow" style="color:#FF8A80">Systems &amp; automation</div>
+        <h2>Want to see the systems I build?</h2>
+        <p>CRM pipelines, follow-up workflows, AI agents, process maps and custom apps, with real examples from teams I've run.</p>
+      </div>
+      <a class="btn btn-red" href="/systems/">See my systems work</a>
+    </div>
+  </div>
+</section>
+
+<!-- PROOF -->
+<section class="tint proof">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="eyebrow">Proof</div>
+      <h2>See it for yourself</h2>
+    </div>
+    <div class="grid3">
+      <a class="card" href="https://drive.google.com/file/d/1X02ALpccSUmawNvydPAuLTMJQqRwp5gy/view"><div class="icon">▶</div><h3>Client testimonial</h3><p>Hear from someone I've worked with.</p></a>
+      <a class="card" href="https://drive.google.com/file/d/1CFic5wlTrBZuzFX2hHF4XeCnqsX_2cQP/view"><div class="icon">CV</div><h3>Resume</h3><p>My full work history and skills.</p></a>
+      <a class="card" href="https://drive.google.com/file/d/1ayOl8ODjnHZShcm-S-vzv3mgSEZHdc8Q/view"><div class="icon">SOP</div><h3>Sample SOP</h3><p>How I document a process so anyone can run it.</p></a>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <div class="wrap">
+    <div class="eyebrow">Let's talk</div>
+    <h2>Need someone to run your operations?</h2>
+    <p>Whether you need a COO, a Director of Operations or a right hand to take the day-to-day off your plate, let's have a quick call and see if we're a fit.</p>
+    <div class="ctas">
+      <a class="btn btn-red" href="https://wa.me/639774979623">Message me on WhatsApp</a>
+      <a class="btn btn-blue" href="https://calendly.com/eugene-econlinesolutions/30min">Book a 30-minute call</a>
+      <a class="btn btn-ghost" href="mailto:eugenemosescruz@gmail.com">Email me</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Eugene Cruz · Pampanga, Philippines</span>
+    <span><a href="/systems/">Systems</a> · <a href="https://wa.me/639774979623">WhatsApp</a> · <a href="mailto:eugenemosescruz@gmail.com">Email</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
