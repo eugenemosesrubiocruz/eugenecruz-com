@@ -20,12 +20,12 @@ h1,h2,h3{font-family:'Plus Jakarta Sans',Inter,sans-serif;letter-spacing:-0.02em
 a{color:var(--navy)} a:hover{color:var(--red)}
 .wrap{max-width:1120px;margin:0 auto;padding:0 24px}
 .eyebrow{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--red)}
-.btn{display:inline-block;padding:13px 22px;border-radius:10px;font-weight:600;font-size:15px;text-decoration:none;transition:transform .15s}
-.btn:hover{transform:translateY(-1px)}
-.btn-red{background:var(--red);color:#fff}.btn-red:hover{color:#fff}
-.btn-blue{background:var(--blue);color:#fff}.btn-blue:hover{color:#fff}
-.btn-ghost{border:1px solid var(--line);color:var(--navy);background:#fff}
-.card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px;box-shadow:0 20px 50px rgba(11,18,32,.06)}
+.ec-btn{display:inline-block;padding:13px 22px;border-radius:10px;font-weight:600;font-size:15px;text-decoration:none;transition:transform .15s}
+.ec-btn:hover{transform:translateY(-1px)}
+.ec-btn-red{background:var(--red);color:#fff}.ec-btn-red:hover{color:#fff}
+.ec-btn-blue{background:var(--blue);color:#fff}.ec-btn-blue:hover{color:#fff}
+.ec-btn-ghost{border:1px solid var(--line);color:var(--navy);background:#fff}
+.ec-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px;box-shadow:0 20px 50px rgba(11,18,32,.06)}
 section{padding:88px 0}
 section.tint{background:var(--tint)}
 .section-head{max-width:720px;margin-bottom:40px}
@@ -39,7 +39,7 @@ header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdro
 .logo span{color:var(--red)}
 .nav ul{display:flex;gap:26px;list-style:none;margin:0;padding:0}
 .nav ul a{text-decoration:none;font-size:14px;font-weight:500}
-.nav .btn{padding:10px 16px;font-size:14px}
+.nav .ec-btn{padding:10px 16px;font-size:14px}
 
 /* hero */
 .hero{padding:72px 0 40px}
@@ -65,8 +65,8 @@ header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdro
 /* grids */
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
-.card h3{font-size:20px;margin-bottom:8px}
-.card p{margin:0;color:var(--muted);font-size:16px}
+.ec-card h3{font-size:20px;margin-bottom:8px}
+.ec-card p{margin:0;color:var(--muted);font-size:16px}
 .icon{width:42px;height:42px;border-radius:12px;background:var(--red-soft);color:var(--red);display:grid;place-items:center;font-weight:800;font-family:'Plus Jakarta Sans';margin-bottom:16px}
 
 /* timeline */
@@ -105,11 +105,11 @@ header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdro
 .band{background:var(--navy);color:#fff;border-radius:24px;padding:48px;display:grid;grid-template-columns:1.4fr 1fr;gap:32px;align-items:center}
 .band h2{color:#fff;font-size:32px}
 .band p{color:#CBD2DC;margin:12px 0 0}
-.band .btn{justify-self:end}
+.band .ec-btn{justify-self:end}
 
 /* proof */
-.proof a.card{text-decoration:none;display:block}
-.proof a.card:hover h3{color:var(--red)}
+.proof a.ec-card{text-decoration:none;display:block}
+.proof a.ec-card:hover h3{color:var(--red)}
 
 /* contact */
 .contact{text-align:center}
@@ -125,7 +125,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
   .stats{grid-template-columns:repeat(2,1fr)}
   .grid3,.steps{grid-template-columns:1fr 1fr}
   .nav ul{display:none}
-  .band .btn{justify-self:start}
+  .band .ec-btn{justify-self:start}
   .photo{max-width:380px}
 }
 @media (max-width:600px){
@@ -133,6 +133,28 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
   .section-head h2,.contact h2{font-size:30px}
   section{padding:64px 0}
 }
+
+/* imported systems sections */
+section.sys{padding:0;font-family:Inter,sans-serif;font-size:16px;line-height:1.55}
+.sys h1,.sys h2,.sys h3{color:inherit}
+
+.pm-card{background:#FFFFFF;border:1px solid #E5E7EB;border-radius:18px;padding:28px;box-shadow:0 20px 50px rgba(11,18,32,0.06)}
+.pm-scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.pm-scroll .b{fill:#FFE27A;stroke:#1F2937;stroke-width:1.3}.pm-scroll .n{fill:#FFFFFF;stroke:#4B5563;stroke-width:1.2;stroke-dasharray:5 4}
+.pm-scroll .d{fill:#F6A15B;stroke:#1F2937;stroke-width:1.3}.pm-scroll .g{fill:#22C55E;stroke:#1F2937;stroke-width:1.2}.pm-scroll .r{fill:#EF4444;stroke:#1F2937;stroke-width:1.2}
+.pm-scroll .a{fill:none;stroke:#1F2937;stroke-width:1.4;marker-end:url(#ah)}.pm-scroll .e{fill:none;stroke:#1F2937;stroke-width:1.4;stroke-dasharray:5 4}
+.pm-scroll .ln{fill:none;stroke:#9CA3AF}.pm-scroll .lb{fill:#DCE8FB;stroke:#9CA3AF}
+.pm-scroll text{fill:#111827;text-anchor:middle;font-size:11.5px}.pm-scroll .td{font-size:10.5px;font-weight:600}.pm-scroll .tn{font-style:italic}.pm-scroll .tb{font-weight:600}
+.pm-scroll .tl{font-size:10px;font-weight:700;fill:#374151;text-anchor:start}.pm-scroll .tlb{font-size:11px;font-weight:600;fill:#374151}.pm-scroll .tt{font-size:13px;font-weight:700;text-anchor:start}
+@media(max-width:640px){.pm-card{padding:18px}}
+
+
+.gh svg .bg{fill:#F5F7FB;stroke:#E2E8F0}.gh svg .sb{fill:#101828}.gh svg .lg{fill:#155EEF}.gh svg .lgt{fill:#FFFFFF;font-size:12px;font-weight:600}.gh svg .sr{fill:#1D2939}.gh svg .srt{fill:#98A2B3;font-size:11px}.gh svg .nt{fill:#D0D5DD;font-size:12px}.gh svg .na{fill:#155EEF}.gh svg .nat{fill:#FFFFFF;font-size:12px;font-weight:600}.gh svg .tb{fill:#FFFFFF;stroke:#E4E7EC}.gh svg .h1{fill:#101828;font-size:16px;font-weight:700}.gh svg .sp{fill:#FEF0C7}.gh svg .spt{fill:#93370D;font-size:11px;font-weight:600;text-anchor:middle}.gh svg .sub{fill:#344054;font-size:13px;font-weight:600}.gh svg .btn{fill:#155EEF}.gh svg .btnt{fill:#FFFFFF;font-size:11.5px;font-weight:600;text-anchor:middle}.gh svg .col{fill:#EEF2F6}.gh svg .ch{fill:#101828;font-size:12.5px;font-weight:700}.gh svg .cm{fill:#667085;font-size:11px}.gh svg .cb0{fill:#98A2B3}.gh svg .cb1{fill:#2E90FA}.gh svg .cb2{fill:#7A5AF8}.gh svg .cb3{fill:#F79009}.gh svg .cb4{fill:#12B76A}.gh svg .card{fill:#FFFFFF;stroke:#E4E7EC}.gh svg .cn{fill:#101828;font-size:12px;font-weight:600}.gh svg .cs{fill:#475467;font-size:11px}.gh svg .ca{fill:#101828;font-size:11.5px;font-weight:700;text-anchor:end}.gh svg .tag{fill:#EFF4FF}.gh svg .tagt{fill:#155EEF;font-size:9.5px;font-weight:600;text-anchor:middle}.gh svg .cf{fill:#98A2B3;font-size:10px}.gh svg .pub{fill:#ECFDF3;stroke:#ABEFC6}.gh svg .pubt{fill:#067647;font-size:11px;font-weight:600;text-anchor:middle}.gh svg .tr,.gh svg .ac,.gh svg .wt,.gh svg .ifn,.gh svg .gl{fill:#FFFFFF;stroke:#D0D5DD}.gh svg .tr{stroke:#12B76A;stroke-width:1.5}.gh svg .ifn{stroke:#F79009;stroke-width:1.5}.gh svg .tri{fill:#D1FADF}.gh svg .aci{fill:#D1E9FF}.gh svg .wti{fill:#EAECF0}.gh svg .ifni{fill:#FEF0C7}.gh svg .gli{fill:#EBE9FE}.gh svg .ni{font-size:13px;text-anchor:middle;fill:#344054}.gh svg .nl{fill:#101828;font-size:12px;font-weight:600}.gh svg .ns{fill:#667085;font-size:10.5px}.gh svg .cn2{stroke:#98A2B3;stroke-width:1.5;fill:none}.gh svg .pl{fill:#FFFFFF;stroke:#98A2B3}.gh svg .plt{fill:#667085;font-size:11px;text-anchor:middle}.gh svg .by{fill:#D1FADF}.gh svg .byt{fill:#067647;font-size:10.5px;font-weight:700;text-anchor:middle}.gh svg .bn{fill:#FEE4E2}.gh svg .bnt{fill:#B42318;font-size:10.5px;font-weight:700;text-anchor:middle}.gh svg .end{fill:#EAECF0}.gh svg .endt{fill:#475467;font-size:10.5px;font-weight:700;text-anchor:middle}.gh-frame{overflow-x:auto;border-radius:12px;box-shadow:0 20px 50px rgba(11,18,32,0.10)}.gh-frame svg{min-width:720px}.gh-wf svg{min-width:460px}
+@media(max-width:640px){.gh-frame svg{min-width:640px}.gh-wf svg{min-width:460px}}
+
+
+.va svg .vbg{fill:#F8FAFC;stroke:#E2E8F0}.va svg .vbar{fill:#E5E7EB}.va svg .d1{fill:#F87171}.va svg .d2{fill:#FBBF24}.va svg .d3{fill:#34D399}.va svg .vurl{fill:#FFFFFF}.va svg .vurlt{fill:#6B7280;font-size:11px;text-anchor:middle}.va svg .vsp{fill:#FEF0C7}.va svg .vspt{fill:#93370D;font-size:11px;font-weight:600;text-anchor:middle}.va svg .dk{fill:#111111}.va svg .dkt{fill:#D1D5DB;font-size:12px;font-weight:600;letter-spacing:0.08em}.va svg .eyb{fill:#B7791F;font-size:11px;font-weight:700;letter-spacing:0.12em}.va svg .bh{fill:#111827;font-size:24px;font-weight:800}.va svg .sc1{fill:#B7791F}.va svg .sc0{fill:#FFFFFF;stroke:#9CA3AF}.va svg .scn{font-size:11px;font-weight:700;fill:#111827}.va svg .stl{fill:#374151;font-size:12px;font-weight:600}.va svg .pn,.va svg .pn2{fill:#FFFFFF;stroke:#E5E7EB}.va svg .ph{fill:#111827;font-size:16px;font-weight:700}.va svg .ph2{fill:#111827;font-size:14px;font-weight:700}.va svg .ps,.va svg .ps2{fill:#6B7280;font-size:11.5px}.va svg .tg1{fill:#123A40}.va svg .tg1t{fill:#FFFFFF;font-size:13px;font-weight:600}.va svg .tg0{fill:#FFFFFF;stroke:#D1D5DB}.va svg .tg0t{fill:#111827;font-size:13px;font-weight:600}.va svg .lb{fill:#374151;font-size:11px;font-weight:600}.va svg .sel{fill:#FFFFFF;stroke:#D1D5DB}.va svg .selt{fill:#111827;font-size:12px}.va svg .szb{fill:#ECFDF5}.va svg .szt{fill:#047857;font-size:10.5px;font-weight:600}.va svg .sv1{fill:#FFFBEB;stroke:#F59E0B}.va svg .sv0{fill:#FFFFFF;stroke:#E5E7EB}.va svg .cb1{fill:#B7791F}.va svg .cb0{fill:#FFFFFF;stroke:#9CA3AF}.va svg .cbt{fill:#FFFFFF;font-size:10px;font-weight:700}.va svg .svn{fill:#111827;font-size:12px;font-weight:600}.va svg .svp{fill:#111827;font-size:12px;font-weight:700}.va svg .svx{fill:#047857;font-size:10.5px;font-style:italic}.va svg .sm{fill:#111111}.va svg .smh{fill:#FFFFFF;font-size:15px;font-weight:700}.va svg .smk{fill:#D1D5DB;font-size:11.5px}.va svg .smv{fill:#FFFFFF;font-size:11.5px;font-weight:600}.va svg .sml{stroke:#374151}.va svg .sme{fill:#F59E0B;font-size:10px;font-weight:700;letter-spacing:0.1em}.va svg .smt{fill:#F59E0B;font-size:22px;font-weight:800}.va svg .smf{fill:#9CA3AF;font-size:10px}.va svg .cta{fill:#B7791F}.va svg .ctat{fill:#FFFFFF;font-size:13px;font-weight:700}.va svg .ap{fill:#111111}.va svg .aph{fill:#FFFFFF;font-size:15px;font-weight:800}.va svg .tb1{fill:#F59E0B}.va svg .tb1t{fill:#111111;font-size:12px;font-weight:700}.va svg .tb0t{fill:#D1D5DB;font-size:12px}.va svg .kp{fill:#FFFFFF;stroke:#E5E7EB}.va svg .kpk{fill:#6B7280;font-size:11.5px}.va svg .kpv{fill:#111827;font-size:22px;font-weight:800}.va svg .qc{fill:#F1F5F9}.va svg .qch{fill:#111827;font-size:13px;font-weight:700}.va svg .qk{fill:#FFFFFF;stroke:#E5E7EB}.va svg .qn{fill:#111827;font-size:12.5px;font-weight:700}.va svg .qt{fill:#6B7280;font-size:11px}.va svg .qs{fill:#4B5563;font-size:11px}.va svg .pp{fill:#DCFCE7}.va svg .ppt{fill:#15803D;font-size:10px;font-weight:700}.va svg .pu{fill:#FEE2E2}.va svg .put{fill:#B91C1C;font-size:10px;font-weight:700}.va svg .mv{fill:#111111}.va svg .mvt{fill:#FFFFFF;font-size:10.5px;font-weight:600}.va svg .bar{fill:#F59E0B}.va svg .trk{fill:#F1F5F9}.va svg .ax{fill:#6B7280;font-size:11px}.va svg .bv{fill:#374151;font-size:10px;font-weight:600}.va svg .sml2{stroke:#F1F5F9}.va-frame{overflow-x:auto;border-radius:12px;box-shadow:0 20px 50px rgba(11,18,32,0.10)}.va-frame svg{min-width:640px}
+
 </style>
 </head>
 <body>
@@ -145,10 +167,10 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
       <li><a href="#leadership">Leadership</a></li>
       <li><a href="#experience">Experience</a></li>
       <li><a href="#results">Results</a></li>
-      <li><a href="/systems/">Systems</a></li>
+      <li><a href="#work">Systems</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
-    <a class="btn btn-red" href="https://wa.me/639774979623">Message me on WhatsApp</a>
+    <a class="ec-btn ec-btn-red" href="https://wa.me/639774979623">Message me on WhatsApp</a>
   </div>
 </header>
 
@@ -163,9 +185,9 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
         <h1>I run the day-to-day so business owners can focus on growth.</h1>
         <p class="lead">11 years leading operations, from a 200-person BPO floor to remote teams for US, UK and European businesses. I build the team, the systems and the rhythm that keep a business running without the owner chasing every update.</p>
         <div class="ctas">
-          <a class="btn btn-red" href="https://wa.me/639774979623">Message me on WhatsApp</a>
-          <a class="btn btn-blue" href="https://calendly.com/eugene-econlinesolutions/30min">Book a 30-minute call</a>
-          <a class="btn btn-ghost" href="https://drive.google.com/file/d/1CFic5wlTrBZuzFX2hHF4XeCnqsX_2cQP/view">View my resume</a>
+          <a class="ec-btn ec-btn-red" href="https://wa.me/639774979623">Message me on WhatsApp</a>
+          <a class="ec-btn ec-btn-blue" href="https://calendly.com/eugene-econlinesolutions/30min">Book a 30-minute call</a>
+          <a class="ec-btn ec-btn-ghost" href="https://drive.google.com/file/d/1CFic5wlTrBZuzFX2hHF4XeCnqsX_2cQP/view">View my resume</a>
         </div>
       </div>
       <div class="photo">
@@ -174,11 +196,11 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
     </div>
 
     <div class="stats">
-      <div class="card stat"><b>11 yrs</b><span>in operations management, 10 of them on US/UK hours</span></div>
-      <div class="card stat"><b>~200</b><span>people led across HR, recruitment, sales, ops and QA</span></div>
-      <div class="card stat"><b>50+</b><span>people hired and trained in the last 2 years</span></div>
-      <div class="card stat"><b>~80%</b><span>fewer missed and overdue tasks after one system rollout</span></div>
-      <div class="card stat"><b>Six Sigma</b><span>certified, so I fix root causes, not symptoms</span></div>
+      <div class="ec-card stat"><b>11 yrs</b><span>in operations management, 10 of them on US/UK hours</span></div>
+      <div class="ec-card stat"><b>~200</b><span>people led across HR, recruitment, sales, ops and QA</span></div>
+      <div class="ec-card stat"><b>50+</b><span>people hired and trained in the last 2 years</span></div>
+      <div class="ec-card stat"><b>~80%</b><span>fewer missed and overdue tasks after one system rollout</span></div>
+      <div class="ec-card stat"><b>Six Sigma</b><span>certified, so I fix root causes, not symptoms</span></div>
     </div>
   </div>
 </section>
@@ -209,12 +231,12 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
       <p>I've held COO, Director of Operations, Operations Manager, Project Manager, HR Manager and Recruitment Manager roles. Here's what that looks like day to day.</p>
     </div>
     <div class="grid3">
-      <div class="card"><div class="icon">01</div><h3>Operations leadership</h3><p>I run the daily rhythm: priorities, check-ins, escalations and weekly reviews, so the owner only steps in for the big decisions.</p></div>
-      <div class="card"><div class="icon">02</div><h3>Hiring &amp; team building</h3><p>Job posts, screening, test tasks, interviews and onboarding. I hire for attitude and remote discipline, then train with clear pass/fail standards.</p></div>
-      <div class="card"><div class="icon">03</div><h3>Coaching &amp; accountability</h3><p>Data first, then a 1-on-1. I find out if it's skill, knowledge or will, set a SMART plan, follow up weekly and make the hard call when needed.</p></div>
-      <div class="card"><div class="icon">04</div><h3>Systems &amp; SOPs</h3><p>Process maps, SOPs, checklists and one source of truth for every task, so work doesn't depend on someone remembering.</p></div>
-      <div class="card"><div class="icon">05</div><h3>KPIs &amp; reporting</h3><p>Simple weekly scorecards per department, with numbers the owner can trust and act on.</p></div>
-      <div class="card"><div class="icon">06</div><h3>AI &amp; automation</h3><p>GoHighLevel, Zapier, Make, AI agents and custom apps to take repetitive work off the team and speed everything up.</p></div>
+      <div class="ec-card"><div class="icon">01</div><h3>Operations leadership</h3><p>I run the daily rhythm: priorities, check-ins, escalations and weekly reviews, so the owner only steps in for the big decisions.</p></div>
+      <div class="ec-card"><div class="icon">02</div><h3>Hiring &amp; team building</h3><p>Job posts, screening, test tasks, interviews and onboarding. I hire for attitude and remote discipline, then train with clear pass/fail standards.</p></div>
+      <div class="ec-card"><div class="icon">03</div><h3>Coaching &amp; accountability</h3><p>Data first, then a 1-on-1. I find out if it's skill, knowledge or will, set a SMART plan, follow up weekly and make the hard call when needed.</p></div>
+      <div class="ec-card"><div class="icon">04</div><h3>Systems &amp; SOPs</h3><p>Process maps, SOPs, checklists and one source of truth for every task, so work doesn't depend on someone remembering.</p></div>
+      <div class="ec-card"><div class="icon">05</div><h3>KPIs &amp; reporting</h3><p>Simple weekly scorecards per department, with numbers the owner can trust and act on.</p></div>
+      <div class="ec-card"><div class="icon">06</div><h3>AI &amp; automation</h3><p>GoHighLevel, Zapier, Make, AI agents and custom apps to take repetitive work off the team and speed everything up.</p></div>
     </div>
   </div>
 </section>
@@ -227,11 +249,11 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
       <h2>My approach to any operation</h2>
     </div>
     <div class="steps">
-      <div class="card step"><h3>Listen and map</h3><p>Talk to the owner and every team member, then map how work really flows today.</p></div>
-      <div class="card step"><h3>Find the root cause</h3><p>Six Sigma thinking: find why things break before fixing anything.</p></div>
-      <div class="card step"><h3>Set clear owners</h3><p>Every task and department gets an owner, a deadline and a KPI.</p></div>
-      <div class="card step"><h3>Coach the team</h3><p>Train, check, follow up weekly, and hold people accountable fairly.</p></div>
-      <div class="card step"><h3>Automate and repeat</h3><p>Turn what works into SOPs and automations so it keeps working.</p></div>
+      <div class="ec-card step"><h3>Listen and map</h3><p>Talk to the owner and every team member, then map how work really flows today.</p></div>
+      <div class="ec-card step"><h3>Find the root cause</h3><p>Six Sigma thinking: find why things break before fixing anything.</p></div>
+      <div class="ec-card step"><h3>Set clear owners</h3><p>Every task and department gets an owner, a deadline and a KPI.</p></div>
+      <div class="ec-card step"><h3>Coach the team</h3><p>Train, check, follow up weekly, and hold people accountable fairly.</p></div>
+      <div class="ec-card step"><h3>Automate and repeat</h3><p>Turn what works into SOPs and automations so it keeps working.</p></div>
     </div>
   </div>
 </section>
@@ -305,7 +327,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
       <p>Client names and internal numbers are kept private. Happy to walk through any of these on a call.</p>
     </div>
     <div class="grid2">
-      <div class="card case">
+      <div class="ec-card case">
         <div class="tag">Agency operations · 100+ clients</div>
         <h3>One intake system for four channels</h3>
         <p>Client requests came in by email, WhatsApp, Slack and SMS, more than 20 a day, and many were missed. The CEO spent his time chasing updates.</p>
@@ -316,7 +338,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
         </ul>
         <div class="result"><b>Result:</b> about 80% fewer missed and overdue tasks, and the CEO moved fully onto sales.</div>
       </div>
-      <div class="card case">
+      <div class="ec-card case">
         <div class="tag">Sales team · US real estate</div>
         <h3>Appointment-setting and closing team</h3>
         <p>At B23 Media I led ad managers, designers, appointment setters and closers, with everyone reporting directly to me.</p>
@@ -327,7 +349,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
         </ul>
         <div class="result"><b>Result:</b> better client retention and a team that ran on clear numbers.</div>
       </div>
-      <div class="card case">
+      <div class="ec-card case">
         <div class="tag">Coaching · Performance</div>
         <h3>From 1% to 3% conversion in one month</h3>
         <p>A rep was converting at 1% against a 5% goal. Instead of a warning, I went to the data.</p>
@@ -338,7 +360,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
         </ul>
         <div class="result"><b>Result:</b> 3% within a month, and what I learned went into new-hire training.</div>
       </div>
-      <div class="card case">
+      <div class="ec-card case">
         <div class="tag">E-commerce · 4 markets</div>
         <h3>Faster launches across four languages</h3>
         <p>A 7-figure DTC business selling in Germany, France, Sweden and Finland needed launches to move faster without breaking.</p>
@@ -361,11 +383,814 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
       <h2>What my first 90 days look like</h2>
     </div>
     <div class="grid3 plan">
-      <div class="card"><div class="phase">Days 1–30 · Learn</div><h3>Understand the business</h3><p>1-on-1s with the owner and every team member, learn the services and the numbers, map current processes, and rank the top pain points.</p></div>
-      <div class="card"><div class="phase">Days 31–60 · Build</div><h3>Set the operating rhythm</h3><p>Clear owners, daily check-ins, a weekly scorecard, SOPs for what keeps breaking, and a fix for the biggest bottleneck first.</p></div>
-      <div class="card"><div class="phase">Days 61–90 · Scale</div><h3>Run it without the owner</h3><p>Routine decisions handled by the team, automations in place, and a weekly update the owner can read in five minutes.</p></div>
+      <div class="ec-card"><div class="phase">Days 1–30 · Learn</div><h3>Understand the business</h3><p>1-on-1s with the owner and every team member, learn the services and the numbers, map current processes, and rank the top pain points.</p></div>
+      <div class="ec-card"><div class="phase">Days 31–60 · Build</div><h3>Set the operating rhythm</h3><p>Clear owners, daily check-ins, a weekly scorecard, SOPs for what keeps breaking, and a fix for the biggest bottleneck first.</p></div>
+      <div class="ec-card"><div class="phase">Days 61–90 · Scale</div><h3>Run it without the owner</h3><p>Routine decisions handled by the team, automations in place, and a weekly update the owner can read in five minutes.</p></div>
     </div>
   </div>
+</section>
+
+<!-- SYSTEMS (from /systems/) -->
+<section id="work" style="background: #0B1220; color: #FFFFFF" class="sys">
+<div style="max-width: 1180px; margin: 0 auto; padding: 80px 32px">
+<p style="margin: 0 0 10px; font-size: 14px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #F87171">Selected work</p>
+<h2 style="margin: 0 0 40px; font-size: clamp(30px, 3.6vw, 44px); line-height: 1.1">Systems I've built and run</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(330px, 1fr)); gap: 20px">
+
+<article style="background: #131C2E; border: 1px solid #1F2A3F; border-radius: 18px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<div style="font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #F87171">GoHighLevel · US local businesses</div>
+<h3 style="margin: 0; font-size: 22px; line-height: 1.25">Lead-to-booking CRM for 100+ service business clients</h3>
+<p style="margin: 0; color: #CBD5E1; font-size: 15px">A US marketing agency served plumbers, roofers, pressure washers, trucking companies and legal and medical firms. Leads came in fast and follow-up depended on people remembering.</p>
+<ul style="margin: 0; padding-left: 18px; color: #E2E8F0; font-size: 15px">
+<li>Pipelines with clear stages from new lead to booked to won</li>
+<li>Tags and smart lists to segment leads by service and status</li>
+<li>Calendars plus automated SMS and email follow-ups and reminders</li>
+<li>Process maps for each client so the team knew who did what</li>
+</ul>
+<p style="margin: 4px 0 0; font-size: 15px; font-weight: 600; color: #FFFFFF">Result: every lead had an owner, a stage and a next step.</p>
+</article>
+
+<article style="background: #131C2E; border: 1px solid #1F2A3F; border-radius: 18px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<div style="font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #F87171">Zapier · Make · ClickUp</div>
+<h3 style="margin: 0; font-size: 22px; line-height: 1.25">One intake system for requests from 4 channels</h3>
+<p style="margin: 0; color: #CBD5E1; font-size: 15px">Client requests (20+ a day) arrived by email, WhatsApp, Slack and SMS, and many were missed.</p>
+<ul style="margin: 0; padding-left: 18px; color: #E2E8F0; font-size: 15px">
+<li>Automations turned every message into a task with an owner and due date</li>
+<li>One ClickUp space became the single source of truth</li>
+<li>Daily meetings ran off one live task list</li>
+</ul>
+<p style="margin: 4px 0 0; font-size: 15px; font-weight: 600; color: #FFFFFF">Result: about 80% fewer missed and overdue tasks, and the CEO moved fully onto sales.</p>
+</article>
+
+<article style="background: #131C2E; border: 1px solid #1F2A3F; border-radius: 18px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<div style="font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #F87171">Custom web app · Database</div>
+<h3 style="margin: 0; font-size: 22px; line-height: 1.25">Online booking + POS system for a service business</h3>
+<p style="margin: 0; color: #CBD5E1; font-size: 15px">An auto detailing shop took bookings by Messenger and tracked sales on paper. I built a full system to replace both.</p>
+<ul style="margin: 0; padding-left: 18px; color: #E2E8F0; font-size: 15px">
+<li>Public booking page with size-based pricing for 950+ vehicle models</li>
+<li>Discount codes, bundles and PDF booking confirmations</li>
+<li>Staff queue, check-in, expenses and cash-on-hand reports</li>
+<li>Ad auto-replies now send customers straight to the booking page</li>
+</ul>
+<p style="margin: 4px 0 0; font-size: 15px; font-weight: 600; color: #FFFFFF">Result: staff actions went from about 2 seconds to 0.3 seconds each.</p>
+</article>
+
+<article style="background: #131C2E; border: 1px solid #1F2A3F; border-radius: 18px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<div style="font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #F87171">AI agents · Helpdesk · Shopify · Discord</div>
+<h3 style="margin: 0; font-size: 22px; line-height: 1.25">AI-run customer service workflow for a DTC brand</h3>
+<p style="margin: 0; color: #CBD5E1; font-size: 15px">A growing e-commerce brand had a CS backlog and team updates spread across Discord.</p>
+<ul style="margin: 0; padding-left: 18px; color: #E2E8F0; font-size: 15px">
+<li>AI agent with written rules for replying, closing and escalating tickets</li>
+<li>Order lookups pulled from Shopify inside the helpdesk</li>
+<li>Supplier and team updates from Discord acted on in the same run</li>
+<li>One command clears the backlog end to end</li>
+</ul>
+<p style="margin: 4px 0 0; font-size: 15px; font-weight: 600; color: #FFFFFF">Result: the daily backlog is handled in one pass instead of ticket by ticket.</p>
+</article>
+
+<article style="background: #131C2E; border: 1px solid #1F2A3F; border-radius: 18px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<div style="font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #F87171">Lead gen · Booking · Outreach</div>
+<h3 style="margin: 0; font-size: 22px; line-height: 1.25">Website and lead pipeline for my systems agency</h3>
+<p style="margin: 0; color: #CBD5E1; font-size: 15px">I launched ECOS Systems to build custom ops systems, and built its whole front end myself.</p>
+<ul style="margin: 0; padding-left: 18px; color: #E2E8F0; font-size: 15px">
+<li>Landing page on Cloudflare Pages with a custom domain</li>
+<li>Calendly booking that qualifies leads by business type</li>
+<li>Scraped and scored a 42-lead list of Dallas–Fort Worth service businesses</li>
+<li>Personalized cold email outreach tracked in a lead sheet</li>
+</ul>
+<p style="margin: 4px 0 0; font-size: 15px; font-weight: 600; color: #FFFFFF">Result: landed the first client within days of launch. <a href="https://systems.econlinesolutions.com" style="color: #F87171">See the site</a></p>
+</article>
+
+<article style="background: #131C2E; border: 1px solid #1F2A3F; border-radius: 18px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<div style="font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #F87171">CRM · Sales ops · Real estate</div>
+<h3 style="margin: 0; font-size: 22px; line-height: 1.25">Appointment-setting engine for US real estate clients</h3>
+<p style="margin: 0; color: #CBD5E1; font-size: 15px">At B23 Media I led a team of nine: ad managers, designers, appointment setters and closers.</p>
+<ul style="margin: 0; padding-left: 18px; color: #E2E8F0; font-size: 15px">
+<li>Booking targets and qualifying scripts built into the CRM flow</li>
+<li>Weekly KPI reviews to catch problems before clients did</li>
+<li>Coached one rep from 1% to 3% conversion in a month</li>
+</ul>
+<p style="margin: 4px 0 0; font-size: 15px; font-weight: 600; color: #FFFFFF">Result: better client retention through data-driven workflows.</p>
+</article>
+
+</div>
+</div>
+</section>
+
+<section id="process" style="background: #FFFFFF" class="sys">
+<div style="max-width: 1180px; margin: 0 auto; padding: 80px 32px">
+<p style="margin: 0 0 10px; font-size: 14px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #D52B1E">Process maps</p>
+<h2 style="margin: 0 0 12px; font-size: clamp(30px, 3.6vw, 44px); line-height: 1.1">How I map a business before I automate it</h2>
+<p style="margin: 0 0 32px; color: #4B5563; font-size: 17px; max-width: 760px">Simplified versions of process maps I built for real teams. Client names, numbers and internal details are removed.</p>
+<div style="display: flex; flex-direction: column; gap: 28px">
+<div class="pm-card"><div style="font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #D52B1E">Lead gen agency</div><h3 style="margin: 6px 0 4px; font-size: 24px; line-height: 1.25; color: #0B1220">Lead-to-booked-call engine</h3><p style="margin: 0 0 16px; color: #4B5563; font-size: 15px">Leads from every source land in one CRM, get the right follow-up by channel, and end in a booked call.</p><div class="pm-scroll"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1142 744" role="img" aria-label="Lead-to-booked-call engine flowchart" style="width:100%;min-width:880px;height:auto;display:block;font-family:Inter, Arial, sans-serif">
+<rect x="0.5" y="0.5" width="1141" height="743" fill="#FFFFFF" stroke="#D1D5DB"></rect>
+<text class="tt" x="12" y="25">LEAD-TO-BOOKED-CALL ENGINE</text>
+<rect class="ln" x="10" y="40" width="1122" height="222"></rect>
+<rect class="lb" x="10" y="40" width="46" height="222"></rect>
+<text transform="translate(37.0,151.0) rotate(-90)" class="tlb">Lead sources</text>
+<rect class="ln" x="10" y="262" width="1122" height="118"></rect>
+<rect class="lb" x="10" y="262" width="46" height="118"></rect>
+<text transform="translate(37.0,321.0) rotate(-90)" class="tlb">CRM</text>
+<rect class="ln" x="10" y="380" width="1122" height="118"></rect>
+<rect class="lb" x="10" y="380" width="46" height="118"></rect>
+<text transform="translate(37.0,439.0) rotate(-90)" class="tlb">Outreach</text>
+<rect class="ln" x="10" y="498" width="1122" height="118"></rect>
+<rect class="lb" x="10" y="498" width="46" height="118"></rect>
+<text transform="translate(37.0,557.0) rotate(-90)" class="tlb">Booking</text>
+<rect class="ln" x="10" y="616" width="1122" height="118"></rect>
+<rect class="lb" x="10" y="616" width="46" height="118"></rect>
+<text transform="translate(37.0,675.0) rotate(-90)" class="tlb">Outcome</text>
+<path class="a" d="M190,105 L252,105"></path>
+<path class="a" d="M396,105 L428,105"></path>
+<path class="a" d="M148,121 L148,205 L252,205"></path>
+<path class="a" d="M500,136 L500,290"></path>
+<path class="a" d="M324,236 L324,274 L500,274 L500,290"></path>
+<path class="a" d="M500,352 L500,392 L324,392 L324,408"></path>
+<path class="a" d="M500,352 L500,408"></path>
+<path class="a" d="M500,352 L500,392 L676,392 L676,408"></path>
+<path class="e" d="M748,439 L780,439"></path>
+<path class="a" d="M324,470 L324,526"></path>
+<path class="a" d="M500,470 L500,526"></path>
+<path class="a" d="M676,470 L676,526"></path>
+<path class="a" d="M500,588 L500,644"></path>
+<path class="a" d="M324,588 L324,628 L500,628 L500,644"></path>
+<path class="a" d="M676,588 L676,628 L500,628 L500,644"></path>
+<path class="a" d="M572,675 L604,675"></path>
+<path class="a" d="M748,675 L810,675"></path>
+<rect class="g" x="106" y="89" width="84" height="32" rx="16"></rect>
+<text class="tb" x="148" y="109"><tspan x="148" dy="0">START</tspan></text>
+<rect class="b" x="252" y="74" width="144" height="62" rx="9"></rect>
+<text class="t" x="324" y="109"><tspan x="324" dy="0">Paid social ads</tspan></text>
+<rect class="b" x="428" y="74" width="144" height="62" rx="9"></rect>
+<text class="t" x="500" y="109"><tspan x="500" dy="0">Instant lead form</tspan></text>
+<rect class="b" x="252" y="174" width="144" height="62" rx="9"></rect>
+<text class="t" x="324" y="202"><tspan x="324" dy="0">Scraped and verified</tspan><tspan x="324" dy="14.0">email lists</tspan></text>
+<rect class="b" x="428" y="290" width="144" height="62" rx="9"></rect>
+<text class="t" x="500" y="311"><tspan x="500" dy="0">All leads land in</tspan><tspan x="500" dy="14.0">GoHighLevel, tagged</tspan><tspan x="500" dy="14.0">by source</tspan></text>
+<rect class="b" x="252" y="408" width="144" height="62" rx="9"></rect>
+<text class="t" x="324" y="443"><tspan x="324" dy="0">Email sequences</tspan></text>
+<rect class="b" x="428" y="408" width="144" height="62" rx="9"></rect>
+<text class="t" x="500" y="443"><tspan x="500" dy="0">SMS and WhatsApp</tspan></text>
+<rect class="b" x="604" y="408" width="144" height="62" rx="9"></rect>
+<text class="t" x="676" y="443"><tspan x="676" dy="0">Phone calls</tspan></text>
+<rect class="n" x="780" y="408" width="144" height="62" rx="9"></rect>
+<text class="tn" x="852" y="429"><tspan x="852" dy="0">Message tailored by</tspan><tspan x="852" dy="14.0">lead type: ad, cold</tspan><tspan x="852" dy="14.0">or LinkedIn</tspan></text>
+<rect class="b" x="428" y="526" width="144" height="62" rx="9"></rect>
+<text class="t" x="500" y="554"><tspan x="500" dy="0">AI appointment-</tspan><tspan x="500" dy="14.0">setting bot</tspan></text>
+<rect class="b" x="252" y="526" width="144" height="62" rx="9"></rect>
+<text class="t" x="324" y="554"><tspan x="324" dy="0">Funnel page with</tspan><tspan x="324" dy="14.0">booking calendar</tspan></text>
+<rect class="b" x="604" y="526" width="144" height="62" rx="9"></rect>
+<text class="t" x="676" y="554"><tspan x="676" dy="0">Human setter for warm</tspan><tspan x="676" dy="14.0">leads</tspan></text>
+<rect class="b" x="428" y="644" width="144" height="62" rx="9"></rect>
+<text class="t" x="500" y="679"><tspan x="500" dy="0">Call booked</tspan></text>
+<rect class="b" x="604" y="644" width="144" height="62" rx="9"></rect>
+<text class="t" x="676" y="672"><tspan x="676" dy="0">Hand off to closer</tspan><tspan x="676" dy="14.0">with notes</tspan></text>
+<rect class="r" x="810" y="659" width="84" height="32" rx="16"></rect>
+<text class="tb" x="852" y="679"><tspan x="852" dy="0">END</tspan></text>
+</svg></div></div>
+<div class="pm-card"><div style="font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #D52B1E">SMM agency</div><h3 style="margin: 6px 0 4px; font-size: 24px; line-height: 1.25; color: #0B1220">Client journey: onboarding to production</h3><p style="margin: 0 0 16px; color: #4B5563; font-size: 15px">Every client follows the same path, with follow-up loops so nothing stalls.</p><div class="pm-scroll"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1142 952" role="img" aria-label="SMM agency client journey flowchart" style="width:100%;min-width:880px;height:auto;display:block;font-family:Inter, Arial, sans-serif">
+<rect x="0.5" y="0.5" width="1141" height="951" fill="#FFFFFF" stroke="#D1D5DB"></rect>
+<text class="tt" x="12" y="25">SMM AGENCY CLIENT JOURNEY</text>
+<rect class="ln" x="10" y="40" width="1122" height="222"></rect>
+<rect class="lb" x="10" y="40" width="46" height="222"></rect>
+<text transform="translate(37.0,151.0) rotate(-90)" class="tlb">Onboarding</text>
+<rect class="ln" x="10" y="262" width="1122" height="118"></rect>
+<rect class="lb" x="10" y="262" width="46" height="118"></rect>
+<text transform="translate(37.0,321.0) rotate(-90)" class="tlb">Kickoff call</text>
+<rect class="ln" x="10" y="380" width="1122" height="222"></rect>
+<rect class="lb" x="10" y="380" width="46" height="222"></rect>
+<text transform="translate(37.0,491.0) rotate(-90)" class="tlb">Strategy</text>
+<rect class="ln" x="10" y="602" width="1122" height="222"></rect>
+<rect class="lb" x="10" y="602" width="46" height="222"></rect>
+<text transform="translate(37.0,713.0) rotate(-90)" class="tlb">Content planning</text>
+<rect class="ln" x="10" y="824" width="1122" height="118"></rect>
+<rect class="lb" x="10" y="824" width="46" height="118"></rect>
+<text transform="translate(37.0,883.0) rotate(-90)" class="tlb">Production</text>
+<path class="a" d="M190,105 L252,105"></path>
+<path class="e" d="M324,136 L324,174"></path>
+<path class="a" d="M396,105 L428,105"></path>
+<path class="a" d="M572,105 L612,105"></path>
+<path class="a" d="M740,105 L780,105"></path>
+<text class="tl" x="746" y="99">YES</text>
+<path class="a" d="M676,144 L676,174"></path>
+<text class="tl" x="682" y="158">NO</text>
+<path class="a" d="M604,205 L500,205 L500,136"></path>
+<path class="a" d="M924,105 L964,105"></path>
+<path class="a" d="M1028,144 L1028,174"></path>
+<text class="tl" x="1034" y="158">NO</text>
+<path class="a" d="M956,205 L852,205 L852,136"></path>
+<path class="a" d="M1092,105 L1106,105 L1106,274 L324,274 L324,290"></path>
+<text class="tl" x="1096" y="99">YES</text>
+<path class="a" d="M396,321 L428,321"></path>
+<path class="a" d="M572,321 L604,321"></path>
+<path class="a" d="M748,321 L788,321"></path>
+<path class="a" d="M916,321 L956,321"></path>
+<text class="tl" x="922" y="315">YES</text>
+<path class="a" d="M1028,352 L1028,392 L324,392 L324,414"></path>
+<path class="a" d="M396,445 L428,445"></path>
+<path class="a" d="M572,445 L604,445"></path>
+<path class="a" d="M748,445 L780,445"></path>
+<path class="a" d="M924,445 L964,445"></path>
+<path class="a" d="M1028,484 L1028,514"></path>
+<text class="tl" x="1034" y="498">NO</text>
+<path class="a" d="M956,545 L852,545 L852,476"></path>
+<path class="a" d="M1092,445 L1106,445 L1106,614 L324,614 L324,636"></path>
+<text class="tl" x="1096" y="439">YES</text>
+<path class="a" d="M396,667 L436,667"></path>
+<path class="a" d="M564,667 L604,667"></path>
+<text class="tl" x="570" y="661">YES</text>
+<path class="a" d="M500,706 L500,736"></path>
+<text class="tl" x="506" y="720">NO</text>
+<path class="a" d="M428,767 L324,767 L324,698"></path>
+<path class="a" d="M748,667 L788,667"></path>
+<path class="a" d="M916,667 L956,667"></path>
+<text class="tl" x="922" y="661">YES</text>
+<path class="a" d="M852,706 L852,736"></path>
+<text class="tl" x="858" y="720">NO</text>
+<path class="a" d="M780,767 L676,767 L676,698"></path>
+<path class="a" d="M1028,698 L1028,836 L324,836 L324,852"></path>
+<path class="a" d="M396,883 L428,883"></path>
+<path class="a" d="M572,883 L604,883"></path>
+<path class="a" d="M748,883 L780,883"></path>
+<path class="a" d="M924,883 L986,883"></path>
+<rect class="g" x="106" y="89" width="84" height="32" rx="16"></rect>
+<text class="tb" x="148" y="109"><tspan x="148" dy="0">START</tspan></text>
+<rect class="b" x="252" y="74" width="144" height="62" rx="9"></rect>
+<text class="t" x="324" y="109"><tspan x="324" dy="0">Send welcome email</tspan></text>
+<rect class="n" x="252" y="174" width="144" height="62" rx="9"></rect>
+<text class="tn" x="324" y="195"><tspan x="324" dy="0">Contract, invoice,</tspan><tspan x="324" dy="14.0">brand questionnaire,</tspan><tspan x="324" dy="14.0">workspace invite</tspan></text>
+<rect class="b" x="428" y="74" width="144" height="62" rx="9"></rect>
+<text class="t" x="500" y="102"><tspan x="500" dy="0">Confirm communication</tspan><tspan x="500" dy="14.0">channel</tspan></text>
+<polygon class="d" points="676,66 740,105 676,144 612,105"></polygon>
+<text class="td" x="676" y="102"><tspan x="676" dy="0">Client</tspan><tspan x="676" dy="13.0">joined?</tspan></text>
+<rect class="b" x="604" y="174" width="144" height="62" rx="9"></rect>
+<text class="t" x="676" y="202"><tspan x="676" dy="0">Follow up on the</tspan><tspan x="676" dy="14.0">right channel</tspan></text>
+<rect class="b" x="780" y="74" width="144" height="62" rx="9"></rect>
+<text class="t" x="852" y="102"><tspan x="852" dy="0">Review brand</tspan><tspan x="852" dy="14.0">questionnaire</tspan></text>
+<polygon class="d" points="1028,66 1092,105 1028,144 964,105"></polygon>
+<text class="td" x="1028" y="102"><tspan x="1028" dy="0">Submitted and</tspan><tspan x="1028" dy="13.0">complete?</tspan></text>
+<rect class="b" x="956" y="174" width="144" height="62" rx="9"></rect>
+<text class="t" x="1028" y="202"><tspan x="1028" dy="0">Follow up until it is</tspan><tspan x="1028" dy="14.0">sent</tspan></text>
+<rect class="b" x="252" y="290" width="144" height="62" rx="9"></rect>
+<text class="t" x="324" y="325"><tspan x="324" dy="0">Schedule kickoff call</tspan></text>
+<rect class="b" x="428" y="290" width="144" height="62" rx="9"></rect>
+<text class="t" x="500" y="311"><tspan x="500" dy="0">Discuss goals,</tspan><tspan x="500" dy="14.0">audience, tone and</tspan><tspan x="500" dy="14.0">voice</tspan></text>
+<rect class="b" x="604" y="290" width="144" height="62" rx="9"></rect>
+<text class="t" x="676" y="318"><tspan x="676" dy="0">Outline next steps</tspan><tspan x="676" dy="14.0">and timeline</tspan></text>
+<polygon class="d" points="852,282 916,321 852,360 788,321"></polygon>
+<text class="td" x="852" y="318"><tspan x="852" dy="0">Call</tspan><tspan x="852" dy="13.0">completed?</tspan></text>
+<rect class="b" x="956" y="290" width="144" height="62" rx="9"></rect>
+<text class="t" x="1028" y="318"><tspan x="1028" dy="0">Mark client Active in</tspan><tspan x="1028" dy="14.0">tracker</tspan></text>
+<rect class="b" x="252" y="414" width="144" height="62" rx="9"></rect>
+<text class="t" x="324" y="449"><tspan x="324" dy="0">90-day account audit</tspan></text>
+<rect class="b" x="428" y="414" width="144" height="62" rx="9"></rect>
+<text class="t" x="500" y="442"><tspan x="500" dy="0">Draft strategy</tspan><tspan x="500" dy="14.0">document</tspan></text>
+<rect class="b" x="604" y="414" width="144" height="62" rx="9"></rect>
+<text class="t" x="676" y="442"><tspan x="676" dy="0">Content pillars,</tspan><tspan x="676" dy="14.0">funnel stages, KPIs</tspan></text>
+<rect class="b" x="780" y="414" width="144" height="62" rx="9"></rect>
+<text class="t" x="852" y="449"><tspan x="852" dy="0">Strategy review call</tspan></text>
+<polygon class="d" points="1028,406 1092,445 1028,484 964,445"></polygon>
+<text class="td" x="1028" y="449"><tspan x="1028" dy="0">Approved?</tspan></text>
+<rect class="b" x="956" y="514" width="144" height="62" rx="9"></rect>
+<text class="t" x="1028" y="549"><tspan x="1028" dy="0">Revise and resubmit</tspan></text>
+<rect class="b" x="252" y="636" width="144" height="62" rx="9"></rect>
+<text class="t" x="324" y="664"><tspan x="324" dy="0">Draft ideas in 2-week</tspan><tspan x="324" dy="14.0">batches</tspan></text>
+<polygon class="d" points="500,628 564,667 500,706 436,667"></polygon>
+<text class="td" x="500" y="664"><tspan x="500" dy="0">Team</tspan><tspan x="500" dy="13.0">approved?</tspan></text>
+<rect class="b" x="428" y="736" width="144" height="62" rx="9"></rect>
+<text class="t" x="500" y="771"><tspan x="500" dy="0">Rework ideas</tspan></text>
+<rect class="b" x="604" y="636" width="144" height="62" rx="9"></rect>
+<text class="t" x="676" y="664"><tspan x="676" dy="0">Build scripts from</tspan><tspan x="676" dy="14.0">approved concepts</tspan></text>
+<polygon class="d" points="852,628 916,667 852,706 788,667"></polygon>
+<text class="td" x="852" y="664"><tspan x="852" dy="0">Client</tspan><tspan x="852" dy="13.0">approved?</tspan></text>
+<rect class="b" x="780" y="736" width="144" height="62" rx="9"></rect>
+<text class="t" x="852" y="771"><tspan x="852" dy="0">Apply feedback</tspan></text>
+<rect class="b" x="956" y="636" width="144" height="62" rx="9"></rect>
+<text class="t" x="1028" y="664"><tspan x="1028" dy="0">Move to Ready for</tspan><tspan x="1028" dy="14.0">Production</tspan></text>
+<rect class="b" x="252" y="852" width="144" height="62" rx="9"></rect>
+<text class="t" x="324" y="887"><tspan x="324" dy="0">Produce content</tspan></text>
+<rect class="b" x="428" y="852" width="144" height="62" rx="9"></rect>
+<text class="t" x="500" y="887"><tspan x="500" dy="0">Internal QA</tspan></text>
+<rect class="b" x="604" y="852" width="144" height="62" rx="9"></rect>
+<text class="t" x="676" y="887"><tspan x="676" dy="0">Schedule and publish</tspan></text>
+<rect class="b" x="780" y="852" width="144" height="62" rx="9"></rect>
+<text class="t" x="852" y="880"><tspan x="852" dy="0">Monthly performance</tspan><tspan x="852" dy="14.0">report</tspan></text>
+<rect class="r" x="986" y="867" width="84" height="32" rx="16"></rect>
+<text class="tb" x="1028" y="887"><tspan x="1028" dy="0">END</tspan></text>
+</svg></div></div>
+<div class="pm-card"><div style="font-size: 13px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: #D52B1E">E-commerce</div><h3 style="margin: 6px 0 4px; font-size: 24px; line-height: 1.25; color: #0B1220">Product launch &amp; scaling system</h3><p style="margin: 0 0 16px; color: #4B5563; font-size: 15px">How a multi-market store finds, launches, tests and scales products with clear stop and scale rules.</p><div class="pm-scroll"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1142 1188" role="img" aria-label="Product launch &amp; scaling flowchart" style="width:100%;min-width:880px;height:auto;display:block;font-family:Inter, Arial, sans-serif">
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1F2937"></path></marker></defs>
+<rect x="0.5" y="0.5" width="1141" height="1187" fill="#FFFFFF" stroke="#D1D5DB"></rect>
+<text class="tt" x="12" y="25">PRODUCT LAUNCH &amp; SCALING</text>
+<rect class="ln" x="10" y="40" width="1122" height="118"></rect>
+<rect class="lb" x="10" y="40" width="46" height="118"></rect>
+<text transform="translate(37.0,99.0) rotate(-90)" class="tlb">Product research</text>
+<rect class="ln" x="10" y="158" width="1122" height="118"></rect>
+<rect class="lb" x="10" y="158" width="46" height="118"></rect>
+<text transform="translate(37.0,217.0) rotate(-90)" class="tlb">Store build</text>
+<rect class="ln" x="10" y="276" width="1122" height="118"></rect>
+<rect class="lb" x="10" y="276" width="46" height="118"></rect>
+<text transform="translate(37.0,335.0) rotate(-90)" class="tlb">Localization QA</text>
+<rect class="ln" x="10" y="394" width="1122" height="118"></rect>
+<rect class="lb" x="10" y="394" width="46" height="118"></rect>
+<text transform="translate(37.0,453.0) rotate(-90)" class="tlb">Tracking</text>
+<rect class="ln" x="10" y="512" width="1122" height="222"></rect>
+<rect class="lb" x="10" y="512" width="46" height="222"></rect>
+<text transform="translate(37.0,623.0) rotate(-90)" class="tlb">Ad testing</text>
+<rect class="ln" x="10" y="734" width="1122" height="222"></rect>
+<rect class="lb" x="10" y="734" width="46" height="222"></rect>
+<text transform="translate(37.0,845.0) rotate(-90)" class="tlb">Scaling winners</text>
+<rect class="ln" x="10" y="956" width="1122" height="222"></rect>
+<rect class="lb" x="10" y="956" width="46" height="222"></rect>
+<text transform="translate(37.0,1067.0) rotate(-90)" class="tlb">Automation</text>
+<path class="a" d="M190,99 L252,99"></path>
+<path class="a" d="M396,99 L428,99"></path>
+<path class="a" d="M572,99 L604,99"></path>
+<path class="a" d="M748,99 L780,99"></path>
+<path class="a" d="M852,130 L852,170 L324,170 L324,186"></path>
+<path class="a" d="M396,217 L428,217"></path>
+<path class="a" d="M572,217 L604,217"></path>
+<path class="a" d="M748,217 L780,217"></path>
+<path class="a" d="M852,248 L852,288 L324,288 L324,304"></path>
+<path class="a" d="M396,335 L428,335"></path>
+<path class="a" d="M572,335 L604,335"></path>
+<path class="a" d="M748,335 L780,335"></path>
+<path class="a" d="M852,366 L852,406 L324,406 L324,422"></path>
+<path class="a" d="M396,453 L428,453"></path>
+<path class="a" d="M572,453 L604,453"></path>
+<path class="a" d="M676,484 L676,524 L324,524 L324,546"></path>
+<path class="a" d="M396,577 L428,577"></path>
+<path class="a" d="M572,577 L612,577"></path>
+<path class="a" d="M740,577 L780,577"></path>
+<text class="tl" x="746" y="571">YES</text>
+<path class="a" d="M676,616 L676,661"></path>
+<text class="tl" x="682" y="630">NO</text>
+<path class="a" d="M852,608 L852,746 L324,746 L324,768"></path>
+<path class="a" d="M396,799 L436,799"></path>
+<path class="a" d="M564,799 L604,799"></path>
+<text class="tl" x="570" y="793">YES</text>
+<path class="a" d="M500,838 L500,868"></path>
+<text class="tl" x="506" y="852">NO</text>
+<path class="a" d="M748,799 L780,799"></path>
+<path class="a" d="M924,799 L956,799"></path>
+<path class="a" d="M190,1021 L260,1021"></path>
+<path class="a" d="M388,1021 L428,1021"></path>
+<text class="tl" x="394" y="1015">YES</text>
+<path class="a" d="M324,1060 L324,1105"></path>
+<text class="tl" x="330" y="1074">NO</text>
+<path class="a" d="M572,1021 L604,1021"></path>
+<path class="a" d="M748,1021 L780,1021"></path>
+<path class="a" d="M924,1021 L986,1021"></path>
+<rect class="g" x="106" y="83" width="84" height="32" rx="16"></rect>
+<text class="tb" x="148" y="103"><tspan x="148" dy="0">START</tspan></text>
+<rect class="b" x="252" y="68" width="144" height="62" rx="9"></rect>
+<text class="t" x="324" y="96"><tspan x="324" dy="0">Scan marketplaces and</tspan><tspan x="324" dy="14.0">competitor ads</tspan></text>
+<rect class="b" x="428" y="68" width="144" height="62" rx="9"></rect>
+<text class="t" x="500" y="96"><tspan x="500" dy="0">Shortlist products</tspan><tspan x="500" dy="14.0">with proven demand</tspan></text>
+<rect class="b" x="604" y="68" width="144" height="62" rx="9"></rect>
+<text class="t" x="676" y="96"><tspan x="676" dy="0">Check supplier price</tspan><tspan x="676" dy="14.0">and shipping times</tspan></text>
+<rect class="b" x="780" y="68" width="144" height="62" rx="9"></rect>
+<text class="t" x="852" y="96"><tspan x="852" dy="0">Hand off to launch</tspan><tspan x="852" dy="14.0">team</tspan></text>
+<rect class="b" x="252" y="186" width="144" height="62" rx="9"></rect>
+<text class="t" x="324" y="214"><tspan x="324" dy="0">Review competitor</tspan><tspan x="324" dy="14.0">landing page</tspan></text>
+<rect class="b" x="428" y="186" width="144" height="62" rx="9"></rect>
+<text class="t" x="500" y="214"><tspan x="500" dy="0">Build from our page</tspan><tspan x="500" dy="14.0">template</tspan></text>
+<rect class="b" x="604" y="186" width="144" height="62" rx="9"></rect>
+<text class="t" x="676" y="214"><tspan x="676" dy="0">Localize branding,</tspan><tspan x="676" dy="14.0">prices and currency</tspan></text>
+<rect class="b" x="780" y="186" width="144" height="62" rx="9"></rect>
+<text class="t" x="852" y="214"><tspan x="852" dy="0">Connect and test</tspan><tspan x="852" dy="14.0">checkout</tspan></text>
+<rect class="b" x="252" y="304" width="144" height="62" rx="9"></rect>
+<text class="t" x="324" y="332"><tspan x="324" dy="0">Translate for each</tspan><tspan x="324" dy="14.0">market</tspan></text>
+<rect class="b" x="428" y="304" width="144" height="62" rx="9"></rect>
+<text class="t" x="500" y="332"><tspan x="500" dy="0">Native-speaker</tspan><tspan x="500" dy="14.0">proofread</tspan></text>
+<rect class="b" x="604" y="304" width="144" height="62" rx="9"></rect>
+<text class="t" x="676" y="339"><tspan x="676" dy="0">Check product details</tspan></text>
+<rect class="b" x="780" y="304" width="144" height="62" rx="9"></rect>
+<text class="t" x="852" y="339"><tspan x="852" dy="0">Suggest visual fixes</tspan></text>
+<rect class="b" x="252" y="422" width="144" height="62" rx="9"></rect>
+<text class="t" x="324" y="450"><tspan x="324" dy="0">Install tracking</tspan><tspan x="324" dy="14.0">pixel</tspan></text>
+<rect class="b" x="428" y="422" width="144" height="62" rx="9"></rect>
+<text class="t" x="500" y="450"><tspan x="500" dy="0">Connect pixel to</tspan><tspan x="500" dy="14.0">landing page</tspan></text>
+<rect class="b" x="604" y="422" width="144" height="62" rx="9"></rect>
+<text class="t" x="676" y="457"><tspan x="676" dy="0">Test purchase events</tspan></text>
+<rect class="b" x="252" y="546" width="144" height="62" rx="9"></rect>
+<text class="t" x="324" y="574"><tspan x="324" dy="0">Prepare 2+ creatives</tspan><tspan x="324" dy="14.0">per product</tspan></text>
+<rect class="b" x="428" y="546" width="144" height="62" rx="9"></rect>
+<text class="t" x="500" y="574"><tspan x="500" dy="0">Launch test with</tspan><tspan x="500" dy="14.0">fixed daily budget</tspan></text>
+<polygon class="d" points="676,538 740,577 676,616 612,577"></polygon>
+<text class="td" x="676" y="574"><tspan x="676" dy="0">Sale before</tspan><tspan x="676" dy="13.0">kill limit?</tspan></text>
+<rect class="b" x="780" y="546" width="144" height="62" rx="9"></rect>
+<text class="t" x="852" y="581"><tspan x="852" dy="0">Keep test running</tspan></text>
+<rect class="r" x="634" y="661" width="84" height="32" rx="16"></rect>
+<text class="tb" x="676" y="681"><tspan x="676" dy="0">END</tspan></text>
+<rect class="b" x="252" y="768" width="144" height="62" rx="9"></rect>
+<text class="t" x="324" y="796"><tspan x="324" dy="0">Review results after</tspan><tspan x="324" dy="14.0">3 days</tspan></text>
+<polygon class="d" points="500,760 564,799 500,838 436,799"></polygon>
+<text class="td" x="500" y="796"><tspan x="500" dy="0">Hit sales and</tspan><tspan x="500" dy="13.0">ROAS target?</tspan></text>
+<rect class="b" x="604" y="768" width="144" height="62" rx="9"></rect>
+<text class="t" x="676" y="796"><tspan x="676" dy="0">Log winner in product</tspan><tspan x="676" dy="14.0">sheet</tspan></text>
+<rect class="b" x="780" y="768" width="144" height="62" rx="9"></rect>
+<text class="t" x="852" y="796"><tspan x="852" dy="0">Scale budget on</tspan><tspan x="852" dy="14.0">schedule</tspan></text>
+<rect class="b" x="956" y="768" width="144" height="62" rx="9"></rect>
+<text class="t" x="1028" y="796"><tspan x="1028" dy="0">Creative team builds</tspan><tspan x="1028" dy="14.0">variations</tspan></text>
+<rect class="b" x="428" y="868" width="144" height="62" rx="9"></rect>
+<text class="t" x="500" y="896"><tspan x="500" dy="0">Stop and test next</tspan><tspan x="500" dy="14.0">product</tspan></text>
+<rect class="g" x="106" y="1005" width="84" height="32" rx="16"></rect>
+<text class="tb" x="148" y="1025"><tspan x="148" dy="0">START</tspan></text>
+<polygon class="d" points="324,982 388,1021 324,1060 260,1021"></polygon>
+<text class="td" x="324" y="1012"><tspan x="324" dy="0">Ad still</tspan><tspan x="324" dy="13.0">active after</tspan><tspan x="324" dy="13.0">72 hrs?</tspan></text>
+<rect class="b" x="428" y="990" width="144" height="62" rx="9"></rect>
+<text class="t" x="500" y="1018"><tspan x="500" dy="0">Auto-post creative</tspan><tspan x="500" dy="14.0">request in team chat</tspan></text>
+<rect class="b" x="604" y="990" width="144" height="62" rx="9"></rect>
+<text class="t" x="676" y="1018"><tspan x="676" dy="0">Log request in</tspan><tspan x="676" dy="14.0">creative tracker</tspan></text>
+<rect class="b" x="780" y="990" width="144" height="62" rx="9"></rect>
+<text class="t" x="852" y="1018"><tspan x="852" dy="0">Daily spend, sales</tspan><tspan x="852" dy="14.0">and ROAS report</tspan></text>
+<rect class="r" x="986" y="1005" width="84" height="32" rx="16"></rect>
+<text class="tb" x="1028" y="1025"><tspan x="1028" dy="0">END</tspan></text>
+<rect class="r" x="282" y="1105" width="84" height="32" rx="16"></rect>
+<text class="tb" x="324" y="1125"><tspan x="324" dy="0">END</tspan></text>
+</svg></div></div>
+</div>
+</div>
+</section>
+
+<section id="ghl" style="background: #FFFFFF; border-top: 1px solid #E5E7EB" class="sys">
+<div style="max-width: 1180px; margin: 0 auto; padding: 80px 32px">
+<p style="margin: 0 0 10px; font-size: 14px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #D52B1E">GoHighLevel snapshots</p>
+<h2 style="margin: 0 0 12px; font-size: clamp(30px, 3.6vw, 44px); line-height: 1.1">Pipelines and workflows I set up</h2>
+<p style="margin: 0 0 32px; color: #4B5563; font-size: 17px; max-width: 760px">Rebuilt from setups I ran for local service businesses and lead gen teams. All names and numbers are sample data, so no client details are shown.</p>
+<div class="gh"><div class="gh-frame"><svg xmlns="http://www.w3.org/2000/svg" viewBox="170 0 970 560" role="img" aria-label="Opportunities (sample data)" style="width:100%;height:auto;display:block;font-family:Inter, Arial, sans-serif">
+<rect class="bg" x="0" y="0" width="1140" height="560" rx="10"></rect>
+<rect class="tb" x="170" y="0" width="970" height="52"></rect><text class="h1" x="194" y="32">Opportunities</text>
+<rect class="sp" x="990" y="15" width="128" height="24" rx="12"></rect><text class="spt" x="1054" y="31">Sample data</text>
+<text class="sub" x="194" y="80">Pipeline: Lead to Booking (home services)</text>
+<rect class="btn" x="980" y="64" width="136" height="28" rx="6"></rect><text class="btnt" x="1048" y="83">+ Add opportunity</text>
+<rect class="col" x="186" y="104" width="184" height="440" rx="8"></rect>
+<text class="ch" x="198" y="126">New Lead</text><text class="cm" x="198" y="144">12 opportunities · $5,400</text>
+<rect class="cb0" x="186" y="104" width="184" height="4" rx="2"></rect>
+<rect class="card" x="194" y="158" width="168" height="92" rx="7"></rect>
+<text class="cn" x="204" y="180">Maria Lopez</text><text class="cs" x="204" y="198">Roof inspection</text><text class="ca" x="352" y="180">$450</text>
+<rect class="tag" x="204" y="210" width="56" height="18" rx="9"></rect><text class="tagt" x="232.0" y="223">fb-lead</text>
+<text class="cf" x="204" y="242">Owner: Setter · Due today</text>
+<rect class="card" x="194" y="260" width="168" height="92" rx="7"></rect>
+<text class="cn" x="204" y="282">Dan Carter</text><text class="cs" x="204" y="300">Gutter cleaning</text><text class="ca" x="352" y="282">$280</text>
+<rect class="tag" x="204" y="312" width="56" height="18" rx="9"></rect><text class="tagt" x="232.0" y="325">website</text>
+<text class="cf" x="204" y="344">Owner: Setter · Due today</text>
+<rect class="card" x="194" y="362" width="168" height="92" rx="7"></rect>
+<text class="cn" x="204" y="384">Priya Shah</text><text class="cs" x="204" y="402">Pressure washing</text><text class="ca" x="352" y="384">$350</text>
+<rect class="tag" x="204" y="414" width="56" height="18" rx="9"></rect><text class="tagt" x="232.0" y="427">fb-lead</text>
+<text class="cf" x="204" y="446">Owner: Setter · Due today</text>
+<rect class="col" x="376" y="104" width="184" height="440" rx="8"></rect>
+<text class="ch" x="388" y="126">Contacted</text><text class="cm" x="388" y="144">8 opportunities · $3,900</text>
+<rect class="cb1" x="376" y="104" width="184" height="4" rx="2"></rect>
+<rect class="card" x="384" y="158" width="168" height="92" rx="7"></rect>
+<text class="cn" x="394" y="180">Kevin Brooks</text><text class="cs" x="394" y="198">AC tune-up</text><text class="ca" x="542" y="180">$189</text>
+<rect class="tag" x="394" y="210" width="80" height="18" rx="9"></rect><text class="tagt" x="434.0" y="223">sms-replied</text>
+<text class="cf" x="394" y="242">Owner: Setter · Due today</text>
+<rect class="card" x="384" y="260" width="168" height="92" rx="7"></rect>
+<text class="cn" x="394" y="282">Aisha Khan</text><text class="cs" x="394" y="300">Water heater</text><text class="ca" x="542" y="282">$1,200</text>
+<rect class="tag" x="394" y="312" width="68" height="18" rx="9"></rect><text class="tagt" x="428.0" y="325">call-back</text>
+<text class="cf" x="394" y="344">Owner: Setter · Due today</text>
+<rect class="card" x="384" y="362" width="168" height="92" rx="7"></rect>
+<text class="cn" x="394" y="384">Tom Nguyen</text><text class="cs" x="394" y="402">Drain repair</text><text class="ca" x="542" y="384">$320</text>
+<rect class="tag" x="394" y="414" width="56" height="18" rx="9"></rect><text class="tagt" x="422.0" y="427">website</text>
+<text class="cf" x="394" y="446">Owner: Setter · Due today</text>
+<rect class="col" x="566" y="104" width="184" height="440" rx="8"></rect>
+<text class="ch" x="578" y="126">Appointment Booked</text><text class="cm" x="578" y="144">5 opportunities · $4,150</text>
+<rect class="cb2" x="566" y="104" width="184" height="4" rx="2"></rect>
+<rect class="card" x="574" y="158" width="168" height="92" rx="7"></rect>
+<text class="cn" x="584" y="180">Lisa Grant</text><text class="cs" x="584" y="198">Roof repair</text><text class="ca" x="732" y="180">$2,100</text>
+<rect class="tag" x="584" y="210" width="50" height="18" rx="9"></rect><text class="tagt" x="609.0" y="223">booked</text>
+<text class="cf" x="584" y="242">Owner: Setter · Due today</text>
+<rect class="card" x="574" y="260" width="168" height="92" rx="7"></rect>
+<text class="cn" x="584" y="282">Omar Ali</text><text class="cs" x="584" y="300">Driveway wash</text><text class="ca" x="732" y="282">$300</text>
+<rect class="tag" x="584" y="312" width="50" height="18" rx="9"></rect><text class="tagt" x="609.0" y="325">booked</text>
+<text class="cf" x="584" y="344">Owner: Setter · Due today</text>
+<rect class="col" x="756" y="104" width="184" height="440" rx="8"></rect>
+<text class="ch" x="768" y="126">Showed</text><text class="cm" x="768" y="144">4 opportunities · $3,250</text>
+<rect class="cb3" x="756" y="104" width="184" height="4" rx="2"></rect>
+<rect class="card" x="764" y="158" width="168" height="92" rx="7"></rect>
+<text class="cn" x="774" y="180">Ben Ortiz</text><text class="cs" x="774" y="198">HVAC install</text><text class="ca" x="922" y="180">$2,500</text>
+<rect class="tag" x="774" y="210" width="50" height="18" rx="9"></rect><text class="tagt" x="799.0" y="223">showed</text>
+<text class="cf" x="774" y="242">Owner: Setter · Due today</text>
+<rect class="card" x="764" y="260" width="168" height="92" rx="7"></rect>
+<text class="cn" x="774" y="282">Grace Lee</text><text class="cs" x="774" y="300">Deck wash</text><text class="ca" x="922" y="282">$250</text>
+<rect class="tag" x="774" y="312" width="50" height="18" rx="9"></rect><text class="tagt" x="799.0" y="325">showed</text>
+<text class="cf" x="774" y="344">Owner: Setter · Due today</text>
+<rect class="col" x="946" y="104" width="184" height="440" rx="8"></rect>
+<text class="ch" x="958" y="126">Won</text><text class="cm" x="958" y="144">3 opportunities · $4,800</text>
+<rect class="cb4" x="946" y="104" width="184" height="4" rx="2"></rect>
+<rect class="card" x="954" y="158" width="168" height="92" rx="7"></rect>
+<text class="cn" x="964" y="180">Chris Hall</text><text class="cs" x="964" y="198">Roof replacement</text><text class="ca" x="1112" y="180">$3,900</text>
+<rect class="tag" x="964" y="210" width="32" height="18" rx="9"></rect><text class="tagt" x="980.0" y="223">won</text>
+<rect class="tag" x="1001" y="210" width="80" height="18" rx="9"></rect><text class="tagt" x="1041.0" y="223">review-sent</text>
+<text class="cf" x="964" y="242">Owner: Setter · Due today</text>
+<rect class="card" x="954" y="260" width="168" height="92" rx="7"></rect>
+<text class="cn" x="964" y="282">Nina Park</text><text class="cs" x="964" y="300">House wash</text><text class="ca" x="1112" y="282">$420</text>
+<rect class="tag" x="964" y="312" width="32" height="18" rx="9"></rect><text class="tagt" x="980.0" y="325">won</text>
+<text class="cf" x="964" y="344">Owner: Setter · Due today</text>
+</svg></div><h3 style="margin: 18px 0 4px; font-size: 20px; line-height: 1.3; color: #0B1220">Lead-to-booking pipeline</h3><p style="margin: 0; color: #4B5563; font-size: 15px">Every lead gets a stage, an owner and a due date. Tags show where it came from and what happened, so nothing sits untouched.</p></div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr)); gap: 28px; margin-top: 40px">
+<div class="gh"><div class="gh-frame gh-wf"><svg xmlns="http://www.w3.org/2000/svg" viewBox="170 0 550 986" role="img" aria-label="Automation (sample data)" style="width:100%;height:auto;display:block;font-family:Inter, Arial, sans-serif">
+<rect class="bg" x="0" y="0" width="720" height="986" rx="10"></rect>
+<rect class="tb" x="170" y="0" width="550" height="52"></rect><text class="h1" x="194" y="32">Automation</text>
+<rect class="sp" x="570" y="15" width="128" height="24" rx="12"></rect><text class="spt" x="634" y="31">Sample data</text>
+<text class="sub" x="194" y="80">Workflow: Speed-to-lead follow-up</text>
+<rect class="pub" x="600" y="64" width="96" height="26" rx="13"></rect><text class="pubt" x="648" y="82">Published</text>
+<rect class="tr" x="295.0" y="110" width="300" height="54" rx="8"></rect>
+<rect class="tri" x="307.0" y="123" width="28" height="28" rx="6"></rect>
+<text class="ni" x="321.0" y="142">●</text>
+<text class="nl" x="345.0" y="134">New lead from form or ad</text>
+<text class="ns" x="345.0" y="151">Trigger: Form submitted / Lead form</text>
+<line class="cn2" x1="445.0" y1="164" x2="445.0" y2="186"></line><circle class="pl" cx="445.0" cy="175" r="7"></circle><text class="plt" x="445.0" y="179">+</text>
+<rect class="ac" x="295.0" y="186" width="300" height="54" rx="8"></rect>
+<rect class="aci" x="307.0" y="199" width="28" height="28" rx="6"></rect>
+<text class="ni" x="321.0" y="218">▶</text>
+<text class="nl" x="345.0" y="210">Add tag: new-lead</text>
+<text class="ns" x="345.0" y="227">Contact tags</text>
+<line class="cn2" x1="445.0" y1="240" x2="445.0" y2="262"></line><circle class="pl" cx="445.0" cy="251" r="7"></circle><text class="plt" x="445.0" y="255">+</text>
+<rect class="ac" x="295.0" y="262" width="300" height="54" rx="8"></rect>
+<rect class="aci" x="307.0" y="275" width="28" height="28" rx="6"></rect>
+<text class="ni" x="321.0" y="294">▶</text>
+<text class="nl" x="345.0" y="286">Create opportunity</text>
+<text class="ns" x="345.0" y="303">Pipeline: Lead to Booking · New Lead</text>
+<line class="cn2" x1="445.0" y1="316" x2="445.0" y2="338"></line><circle class="pl" cx="445.0" cy="327" r="7"></circle><text class="plt" x="445.0" y="331">+</text>
+<rect class="ac" x="295.0" y="338" width="300" height="54" rx="8"></rect>
+<rect class="aci" x="307.0" y="351" width="28" height="28" rx="6"></rect>
+<text class="ni" x="321.0" y="370">▶</text>
+<text class="nl" x="345.0" y="362">Send SMS: instant reply</text>
+<text class="ns" x="345.0" y="379">Within 1 minute, with booking link</text>
+<line class="cn2" x1="445.0" y1="392" x2="445.0" y2="414"></line><circle class="pl" cx="445.0" cy="403" r="7"></circle><text class="plt" x="445.0" y="407">+</text>
+<rect class="ac" x="295.0" y="414" width="300" height="54" rx="8"></rect>
+<rect class="aci" x="307.0" y="427" width="28" height="28" rx="6"></rect>
+<text class="ni" x="321.0" y="446">▶</text>
+<text class="nl" x="345.0" y="438">Notify setter</text>
+<text class="ns" x="345.0" y="455">Internal SMS + task</text>
+<line class="cn2" x1="445.0" y1="468" x2="445.0" y2="490"></line><circle class="pl" cx="445.0" cy="479" r="7"></circle><text class="plt" x="445.0" y="483">+</text>
+<rect class="wt" x="295.0" y="490" width="300" height="54" rx="8"></rect>
+<rect class="wti" x="307.0" y="503" width="28" height="28" rx="6"></rect>
+<text class="ni" x="321.0" y="522">⏱</text>
+<text class="nl" x="345.0" y="514">Wait 10 minutes</text>
+<text class="ns" x="345.0" y="531">Or until contact replies</text>
+<line class="cn2" x1="445.0" y1="544" x2="445.0" y2="566"></line>
+<rect class="ifn" x="295.0" y="566" width="300" height="54" rx="8"></rect>
+<rect class="ifni" x="307.0" y="579" width="28" height="28" rx="6"></rect>
+<text class="ni" x="321.0" y="598">◆</text>
+<text class="nl" x="345.0" y="590">Lead replied or booked?</text>
+<text class="ns" x="345.0" y="607">If / Else</text>
+<path class="cn2" d="M445.0,620 L445.0,634 L327.0,634 L327.0,650"></path><path class="cn2" d="M445.0,634 L563.0,634 L563.0,650"></path>
+<rect class="by" x="297.0" y="642" width="60" height="18" rx="9"></rect><text class="byt" x="327.0" y="655">Yes</text>
+<rect class="bn" x="533.0" y="642" width="60" height="18" rx="9"></rect><text class="bnt" x="563.0" y="655">No</text>
+<rect class="ac" x="227.0" y="668" width="200" height="50" rx="8"></rect><text class="nl" x="327.0" y="689" style="text-anchor:middle">Move to Contacted</text><text class="ns" x="327.0" y="706" style="text-anchor:middle">Opportunity stage</text>
+<line class="cn2" x1="327.0" y1="718" x2="327.0" y2="732"></line>
+<rect class="gl" x="227.0" y="732" width="200" height="50" rx="8"></rect><text class="nl" x="327.0" y="753" style="text-anchor:middle">Stop follow-up</text><text class="ns" x="327.0" y="770" style="text-anchor:middle">Goal reached</text>
+<line class="cn2" x1="327.0" y1="660" x2="327.0" y2="668"></line>
+<rect class="ac" x="463.0" y="668" width="200" height="50" rx="8"></rect><text class="nl" x="563.0" y="689" style="text-anchor:middle">Send email</text><text class="ns" x="563.0" y="706" style="text-anchor:middle">Follow-up #1 + booking link</text>
+<line class="cn2" x1="563.0" y1="718" x2="563.0" y2="732"></line>
+<rect class="wt" x="463.0" y="732" width="200" height="50" rx="8"></rect><text class="nl" x="563.0" y="753" style="text-anchor:middle">Wait 1 day</text><text class="ns" x="563.0" y="770" style="text-anchor:middle"></text>
+<line class="cn2" x1="563.0" y1="782" x2="563.0" y2="796"></line>
+<rect class="ac" x="463.0" y="796" width="200" height="50" rx="8"></rect><text class="nl" x="563.0" y="817" style="text-anchor:middle">Send SMS</text><text class="ns" x="563.0" y="834" style="text-anchor:middle">Follow-up #2</text>
+<line class="cn2" x1="563.0" y1="846" x2="563.0" y2="860"></line>
+<rect class="ac" x="463.0" y="860" width="200" height="50" rx="8"></rect><text class="nl" x="563.0" y="881" style="text-anchor:middle">Call task for setter</text><text class="ns" x="563.0" y="898" style="text-anchor:middle">Day 2</text>
+<line class="cn2" x1="563.0" y1="660" x2="563.0" y2="668"></line>
+<line class="cn2" x1="327.0" y1="782" x2="327.0" y2="926"></line>
+<line class="cn2" x1="563.0" y1="910" x2="563.0" y2="926"></line>
+<line class="cn2" x1="327.0" y1="926" x2="563.0" y2="926"></line>
+<line class="cn2" x1="445.0" y1="926" x2="445.0" y2="944"></line><rect class="end" x="405.0" y="944" width="80" height="24" rx="12"></rect><text class="endt" x="445.0" y="960">END</text>
+</svg></div><h3 style="margin: 18px 0 4px; font-size: 20px; line-height: 1.3; color: #0B1220">Speed-to-lead follow-up</h3><p style="margin: 0; color: #4B5563; font-size: 15px">New leads get a text within a minute, the setter gets pinged, and follow-ups keep going until the lead replies or books.</p></div>
+<div class="gh"><div class="gh-frame gh-wf"><svg xmlns="http://www.w3.org/2000/svg" viewBox="170 0 550 934" role="img" aria-label="Automation (sample data)" style="width:100%;height:auto;display:block;font-family:Inter, Arial, sans-serif">
+<rect class="bg" x="0" y="0" width="720" height="934" rx="10"></rect>
+<rect class="tb" x="170" y="0" width="550" height="52"></rect><text class="h1" x="194" y="32">Automation</text>
+<rect class="sp" x="570" y="15" width="128" height="24" rx="12"></rect><text class="spt" x="634" y="31">Sample data</text>
+<text class="sub" x="194" y="80">Workflow: Appointment reminders &amp; no-shows</text>
+<rect class="pub" x="600" y="64" width="96" height="26" rx="13"></rect><text class="pubt" x="648" y="82">Published</text>
+<rect class="tr" x="295.0" y="110" width="300" height="54" rx="8"></rect>
+<rect class="tri" x="307.0" y="123" width="28" height="28" rx="6"></rect>
+<text class="ni" x="321.0" y="142">●</text>
+<text class="nl" x="345.0" y="134">Appointment booked</text>
+<text class="ns" x="345.0" y="151">Trigger: Calendar · Customer booked</text>
+<line class="cn2" x1="445.0" y1="164" x2="445.0" y2="186"></line><circle class="pl" cx="445.0" cy="175" r="7"></circle><text class="plt" x="445.0" y="179">+</text>
+<rect class="ac" x="295.0" y="186" width="300" height="54" rx="8"></rect>
+<rect class="aci" x="307.0" y="199" width="28" height="28" rx="6"></rect>
+<text class="ni" x="321.0" y="218">▶</text>
+<text class="nl" x="345.0" y="210">Move to Appointment Booked</text>
+<text class="ns" x="345.0" y="227">Opportunity stage</text>
+<line class="cn2" x1="445.0" y1="240" x2="445.0" y2="262"></line><circle class="pl" cx="445.0" cy="251" r="7"></circle><text class="plt" x="445.0" y="255">+</text>
+<rect class="ac" x="295.0" y="262" width="300" height="54" rx="8"></rect>
+<rect class="aci" x="307.0" y="275" width="28" height="28" rx="6"></rect>
+<text class="ni" x="321.0" y="294">▶</text>
+<text class="nl" x="345.0" y="286">Send confirmation</text>
+<text class="ns" x="345.0" y="303">SMS + email with details</text>
+<line class="cn2" x1="445.0" y1="316" x2="445.0" y2="338"></line><circle class="pl" cx="445.0" cy="327" r="7"></circle><text class="plt" x="445.0" y="331">+</text>
+<rect class="wt" x="295.0" y="338" width="300" height="54" rx="8"></rect>
+<rect class="wti" x="307.0" y="351" width="28" height="28" rx="6"></rect>
+<text class="ni" x="321.0" y="370">⏱</text>
+<text class="nl" x="345.0" y="362">Wait until 24 hrs before</text>
+<line class="cn2" x1="445.0" y1="392" x2="445.0" y2="414"></line><circle class="pl" cx="445.0" cy="403" r="7"></circle><text class="plt" x="445.0" y="407">+</text>
+<rect class="ac" x="295.0" y="414" width="300" height="54" rx="8"></rect>
+<rect class="aci" x="307.0" y="427" width="28" height="28" rx="6"></rect>
+<text class="ni" x="321.0" y="446">▶</text>
+<text class="nl" x="345.0" y="438">Send reminder</text>
+<text class="ns" x="345.0" y="455">SMS + email</text>
+<line class="cn2" x1="445.0" y1="468" x2="445.0" y2="490"></line><circle class="pl" cx="445.0" cy="479" r="7"></circle><text class="plt" x="445.0" y="483">+</text>
+<rect class="wt" x="295.0" y="490" width="300" height="54" rx="8"></rect>
+<rect class="wti" x="307.0" y="503" width="28" height="28" rx="6"></rect>
+<text class="ni" x="321.0" y="522">⏱</text>
+<text class="nl" x="345.0" y="514">Wait until 2 hrs before</text>
+<line class="cn2" x1="445.0" y1="544" x2="445.0" y2="566"></line><circle class="pl" cx="445.0" cy="555" r="7"></circle><text class="plt" x="445.0" y="559">+</text>
+<rect class="ac" x="295.0" y="566" width="300" height="54" rx="8"></rect>
+<rect class="aci" x="307.0" y="579" width="28" height="28" rx="6"></rect>
+<text class="ni" x="321.0" y="598">▶</text>
+<text class="nl" x="345.0" y="590">Send final reminder</text>
+<text class="ns" x="345.0" y="607">SMS</text>
+<line class="cn2" x1="445.0" y1="620" x2="445.0" y2="642"></line>
+<rect class="ifn" x="295.0" y="642" width="300" height="54" rx="8"></rect>
+<rect class="ifni" x="307.0" y="655" width="28" height="28" rx="6"></rect>
+<text class="ni" x="321.0" y="674">◆</text>
+<text class="nl" x="345.0" y="666">Appointment status = showed?</text>
+<text class="ns" x="345.0" y="683">If / Else</text>
+<path class="cn2" d="M445.0,696 L445.0,710 L327.0,710 L327.0,726"></path><path class="cn2" d="M445.0,710 L563.0,710 L563.0,726"></path>
+<rect class="by" x="297.0" y="718" width="60" height="18" rx="9"></rect><text class="byt" x="327.0" y="731">Yes</text>
+<rect class="bn" x="533.0" y="718" width="60" height="18" rx="9"></rect><text class="bnt" x="563.0" y="731">No</text>
+<rect class="ac" x="227.0" y="744" width="200" height="50" rx="8"></rect><text class="nl" x="327.0" y="765" style="text-anchor:middle">Move to Showed</text><text class="ns" x="327.0" y="782" style="text-anchor:middle">Opportunity stage</text>
+<line class="cn2" x1="327.0" y1="794" x2="327.0" y2="808"></line>
+<rect class="ac" x="227.0" y="808" width="200" height="50" rx="8"></rect><text class="nl" x="327.0" y="829" style="text-anchor:middle">Send review request</text><text class="ns" x="327.0" y="846" style="text-anchor:middle">2 hrs after visit</text>
+<line class="cn2" x1="327.0" y1="736" x2="327.0" y2="744"></line>
+<rect class="ac" x="463.0" y="744" width="200" height="50" rx="8"></rect><text class="nl" x="563.0" y="765" style="text-anchor:middle">Send rebook SMS</text><text class="ns" x="563.0" y="782" style="text-anchor:middle">Booking link</text>
+<line class="cn2" x1="563.0" y1="794" x2="563.0" y2="808"></line>
+<rect class="ac" x="463.0" y="808" width="200" height="50" rx="8"></rect><text class="nl" x="563.0" y="829" style="text-anchor:middle">Tag: no-show</text><text class="ns" x="563.0" y="846" style="text-anchor:middle">Setter follows up</text>
+<line class="cn2" x1="563.0" y1="736" x2="563.0" y2="744"></line>
+<line class="cn2" x1="327.0" y1="858" x2="327.0" y2="874"></line>
+<line class="cn2" x1="563.0" y1="858" x2="563.0" y2="874"></line>
+<line class="cn2" x1="327.0" y1="874" x2="563.0" y2="874"></line>
+<line class="cn2" x1="445.0" y1="874" x2="445.0" y2="892"></line><rect class="end" x="405.0" y="892" width="80" height="24" rx="12"></rect><text class="endt" x="445.0" y="908">END</text>
+</svg></div><h3 style="margin: 18px 0 4px; font-size: 20px; line-height: 1.3; color: #0B1220">Appointment reminders and no-shows</h3><p style="margin: 0; color: #4B5563; font-size: 15px">Confirmations and reminders go out on their own. Show-ups get a review request, no-shows get a rebook text and a follow-up task.</p></div>
+</div>
+</div>
+</section>
+
+<section id="apps" style="background: #FFFFFF; border-top: 1px solid #E5E7EB" class="sys">
+<div style="max-width: 1180px; margin: 0 auto; padding: 80px 32px">
+<p style="margin: 0 0 10px; font-size: 14px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #D52B1E">Custom app snapshots</p>
+<h2 style="margin: 0 0 12px; font-size: clamp(30px, 3.6vw, 44px); line-height: 1.1">A booking and POS system I built</h2>
+<p style="margin: 0 0 32px; color: #4B5563; font-size: 17px; max-width: 760px">One system for a service business: customers book online, staff run the queue, and the owner sees sales and cash at a glance. Shown with sample data and no business branding.</p>
+<div class="va"><div class="va-frame"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" role="img" aria-label="Custom app screen (sample data)" style="width:100%;height:auto;display:block;font-family:Inter, Arial, sans-serif">
+<rect class="vbg" x="0" y="0" width="1000" height="620" rx="10"></rect>
+<rect class="vbar" x="0" y="0" width="1000" height="34" rx="10"></rect><rect class="vbar" x="0" y="20" width="1000" height="14"></rect>
+<circle class="d1" cx="18" cy="17" r="5"></circle><circle class="d2" cx="34" cy="17" r="5"></circle><circle class="d3" cx="50" cy="17" r="5"></circle>
+<rect class="vurl" x="330.0" y="8" width="340" height="18" rx="9"></rect><text class="vurlt" x="500.0" y="21">book.yourbusiness.com</text>
+<rect class="dk" x="0" y="34" width="1000" height="56"></rect><text class="dkt" x="500" y="68" style="text-anchor:middle">YOUR BUSINESS · Open 8 AM – 8 PM</text>
+<text class="eyb" x="40" y="124">ONLINE BOOKING</text><text class="bh" x="40" y="156">Book your service in three quick steps</text>
+<circle class="sc1" cx="50" cy="186" r="10"></circle><text class="scn" x="50" y="190" style="text-anchor:middle">1</text><text class="stl" x="68" y="190">Vehicle &amp; services</text>
+<circle class="sc0" cx="220" cy="186" r="10"></circle><text class="scn" x="220" y="190" style="text-anchor:middle">2</text><text class="stl" x="238" y="190">Schedule</text>
+<circle class="sc0" cx="390" cy="186" r="10"></circle><text class="scn" x="390" y="190" style="text-anchor:middle">3</text><text class="stl" x="408" y="190">Your details</text>
+<rect class="pn" x="40" y="212" width="600" height="388" rx="12"></rect>
+<text class="ph" x="62" y="244">Your vehicle</text><text class="ps" x="62" y="262">We use your vehicle size to price each service.</text>
+<rect class="tg1" x="62" y="276" width="270" height="34" rx="8"></rect><text class="tg1t" x="197" y="298" style="text-anchor:middle">Car</text><rect class="tg0" x="348" y="276" width="270" height="34" rx="8"></rect><text class="tg0t" x="483" y="298" style="text-anchor:middle">Motorcycle</text>
+<text class="lb" x="62" y="332">Brand / make</text><rect class="sel" x="62" y="338" width="270" height="32" rx="7"></rect><text class="selt" x="74" y="359">Toyota</text>
+<text class="lb" x="348" y="332">Model</text><rect class="sel" x="348" y="338" width="270" height="32" rx="7"></rect><text class="selt" x="360" y="359">Vios</text>
+<rect class="szb" x="62" y="380" width="200" height="22" rx="11"></rect><text class="szt" x="162" y="395" style="text-anchor:middle">Size: Small (sedan) · auto-set</text>
+<text class="ph" x="62" y="428">Choose your services</text>
+<rect class="sv1" x="62" y="440" width="556" height="34" rx="8"></rect>
+<rect class="cb1" x="74" y="450" width="14" height="14" rx="3"></rect>
+<text class="cbt" x="81" y="461" style="text-anchor:middle">✓</text>
+<text class="svn" x="98" y="461">Exterior wash + vacuum</text><text class="svp" x="606" y="461" style="text-anchor:end">$18</text>
+<rect class="sv1" x="62" y="480" width="556" height="34" rx="8"></rect>
+<rect class="cb1" x="74" y="490" width="14" height="14" rx="3"></rect>
+<text class="cbt" x="81" y="501" style="text-anchor:middle">✓</text>
+<text class="svn" x="98" y="501">Interior detailing</text><text class="svp" x="606" y="501" style="text-anchor:end">$65</text>
+<rect class="sv0" x="62" y="520" width="556" height="34" rx="8"></rect>
+<rect class="cb0" x="74" y="530" width="14" height="14" rx="3"></rect>
+<text class="svn" x="98" y="541">Ceramic coating</text><text class="svp" x="606" y="541" style="text-anchor:end">$220</text>
+<text class="svx" x="300" y="541">Includes free glass + headlight detail</text>
+<rect class="sv0" x="62" y="560" width="556" height="34" rx="8"></rect>
+<rect class="cb0" x="74" y="570" width="14" height="14" rx="3"></rect>
+<text class="svn" x="98" y="581">Engine bay clean</text><text class="svp" x="606" y="581" style="text-anchor:end">$25</text>
+<rect class="sm" x="660" y="212" width="300" height="300" rx="12"></rect>
+<text class="smh" x="682" y="244">Your booking</text>
+<text class="smk" x="682" y="274">Vehicle</text><text class="smv" x="938" y="274" style="text-anchor:end">Toyota Vios</text>
+<text class="smk" x="682" y="298">Size</text><text class="smv" x="938" y="298" style="text-anchor:end">Small</text>
+<text class="smk" x="682" y="322">Date</text><text class="smv" x="938" y="322" style="text-anchor:end">Sat, 9:00 AM</text>
+<line class="sml" x1="682" y1="340" x2="938" y2="340"></line><text class="sme" x="682" y="362">SERVICES</text>
+<text class="smk" x="682" y="384">Exterior wash + vacuum</text><text class="smv" x="938" y="384" style="text-anchor:end">$18</text><text class="smk" x="682" y="404">Interior detailing</text><text class="smv" x="938" y="404" style="text-anchor:end">$65</text>
+<line class="sml" x1="682" y1="420" x2="938" y2="420"></line><text class="smk" x="682" y="450">Estimated total</text><text class="smt" x="938" y="452" style="text-anchor:end">$83</text>
+<text class="smf" x="682" y="476">Discount code applied at checkout · PDF confirmation</text>
+<rect class="cta" x="660" y="528" width="300" height="42" rx="10"></rect><text class="ctat" x="810" y="554" style="text-anchor:middle">Continue to schedule</text>
+<rect class="vsp" x="888" y="44" width="100" height="22" rx="11"></rect><text class="vspt" x="938" y="59">Sample data</text>
+</svg></div><h3 style="margin: 18px 0 4px; font-size: 20px; line-height: 1.3; color: #0B1220">Online booking page</h3><p style="margin: 0; color: #4B5563; font-size: 15px">Customers pick their vehicle and services, see the price instantly, then choose a time. Vehicle size is set automatically from 950+ models.</p></div>
+<div style="display: grid; grid-template-columns: 1fr; gap: 40px; margin-top: 40px">
+<div class="va"><div class="va-frame"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 510" role="img" aria-label="Custom app screen (sample data)" style="width:100%;height:auto;display:block;font-family:Inter, Arial, sans-serif">
+<rect class="vbg" x="0" y="0" width="1000" height="510" rx="10"></rect>
+<rect class="vbar" x="0" y="0" width="1000" height="34" rx="10"></rect><rect class="vbar" x="0" y="20" width="1000" height="14"></rect>
+<circle class="d1" cx="18" cy="17" r="5"></circle><circle class="d2" cx="34" cy="17" r="5"></circle><circle class="d3" cx="50" cy="17" r="5"></circle>
+<rect class="vurl" x="330.0" y="8" width="340" height="18" rx="9"></rect><text class="vurlt" x="500.0" y="21">admin.yourbusiness.com</text>
+<rect class="ap" x="0" y="34" width="1000" height="50"></rect><text class="aph" x="28" y="65">Shop POS</text>
+<rect class="tb1" x="150" y="47" width="59" height="26" rx="13"></rect>
+<text class="tb1t" x="179.5" y="64" style="text-anchor:middle">Queue</text>
+<text class="tb0t" x="258.5" y="64" style="text-anchor:middle">Detailing</text>
+<text class="tb0t" x="372.5" y="64" style="text-anchor:middle">Online bookings</text>
+<text class="tb0t" x="483.0" y="64" style="text-anchor:middle">Check-in</text>
+<text class="tb0t" x="569.0" y="64" style="text-anchor:middle">Expenses</text>
+<text class="tb0t" x="651.5" y="64" style="text-anchor:middle">Reports</text>
+<rect class="kp" x="28" y="100" width="222" height="70" rx="10"></rect><text class="kpk" x="44" y="124">Cars today</text><text class="kpv" x="44" y="154">14</text>
+<rect class="kp" x="266" y="100" width="222" height="70" rx="10"></rect><text class="kpk" x="282" y="124">Sales today</text><text class="kpv" x="282" y="154">$1,240</text>
+<rect class="kp" x="504" y="100" width="222" height="70" rx="10"></rect><text class="kpk" x="520" y="124">Cash on hand</text><text class="kpv" x="520" y="154">$860</text>
+<rect class="kp" x="742" y="100" width="222" height="70" rx="10"></rect><text class="kpk" x="758" y="124">Online bookings</text><text class="kpv" x="758" y="154">5</text>
+<rect class="qc" x="28" y="186" width="304" height="304" rx="10"></rect><text class="qch" x="42" y="210">Waiting · 3</text>
+<rect class="qk" x="38" y="224" width="284" height="74" rx="8"></rect>
+<text class="qn" x="52" y="248">Toyota Vios</text><text class="qt" x="310" y="248" style="text-anchor:end">9:10</text><text class="qs" x="52" y="268">Wash + vacuum · Plate ABC 1234</text>
+<rect class="pu" x="52" y="276" width="56" height="16" rx="8"></rect><text class="put" x="80" y="288" style="text-anchor:middle">Unpaid</text>
+<rect class="mv" x="242" y="274" width="68" height="20" rx="6"></rect><text class="mvt" x="276" y="288" style="text-anchor:middle">Move →</text>
+<rect class="qk" x="38" y="308" width="284" height="74" rx="8"></rect>
+<text class="qn" x="52" y="332">Honda City</text><text class="qt" x="310" y="332" style="text-anchor:end">9:25</text><text class="qs" x="52" y="352">Interior detail · Plate ABC 1234</text>
+<rect class="pu" x="52" y="360" width="56" height="16" rx="8"></rect><text class="put" x="80" y="372" style="text-anchor:middle">Unpaid</text>
+<rect class="mv" x="242" y="358" width="68" height="20" rx="6"></rect><text class="mvt" x="276" y="372" style="text-anchor:middle">Move →</text>
+<rect class="qk" x="38" y="392" width="284" height="74" rx="8"></rect>
+<text class="qn" x="52" y="416">Ford Ranger</text><text class="qt" x="310" y="416" style="text-anchor:end">9:40</text><text class="qs" x="52" y="436">Wash + wax · Plate ABC 1234</text>
+<rect class="pp" x="52" y="444" width="56" height="16" rx="8"></rect><text class="ppt" x="80" y="456" style="text-anchor:middle">Paid</text>
+<rect class="mv" x="242" y="442" width="68" height="20" rx="6"></rect><text class="mvt" x="276" y="456" style="text-anchor:middle">Move →</text>
+<rect class="qc" x="346" y="186" width="304" height="304" rx="10"></rect><text class="qch" x="360" y="210">In progress · 2</text>
+<rect class="qk" x="356" y="224" width="284" height="74" rx="8"></rect>
+<text class="qn" x="370" y="248">Mitsubishi Xpander</text><text class="qt" x="628" y="248" style="text-anchor:end">Bay 1</text><text class="qs" x="370" y="268">Full detail · Plate ABC 1234</text>
+<rect class="pu" x="370" y="276" width="56" height="16" rx="8"></rect><text class="put" x="398" y="288" style="text-anchor:middle">Unpaid</text>
+<rect class="mv" x="560" y="274" width="68" height="20" rx="6"></rect><text class="mvt" x="594" y="288" style="text-anchor:middle">Move →</text>
+<rect class="qk" x="356" y="308" width="284" height="74" rx="8"></rect>
+<text class="qn" x="370" y="332">Nissan Navara</text><text class="qt" x="628" y="332" style="text-anchor:end">Bay 2</text><text class="qs" x="370" y="352">Ceramic coating · Plate ABC 1234</text>
+<rect class="pp" x="370" y="360" width="56" height="16" rx="8"></rect><text class="ppt" x="398" y="372" style="text-anchor:middle">Paid</text>
+<rect class="mv" x="560" y="358" width="68" height="20" rx="6"></rect><text class="mvt" x="594" y="372" style="text-anchor:middle">Move →</text>
+<rect class="qc" x="664" y="186" width="304" height="304" rx="10"></rect><text class="qch" x="678" y="210">Done · 2</text>
+<rect class="qk" x="674" y="224" width="284" height="74" rx="8"></rect>
+<text class="qn" x="688" y="248">Toyota Fortuner</text><text class="qt" x="946" y="248" style="text-anchor:end">8:55</text><text class="qs" x="688" y="268">Wash + vacuum · Plate ABC 1234</text>
+<rect class="pp" x="688" y="276" width="56" height="16" rx="8"></rect><text class="ppt" x="716" y="288" style="text-anchor:middle">Paid</text>
+<rect class="qk" x="674" y="308" width="284" height="74" rx="8"></rect>
+<text class="qn" x="688" y="332">Suzuki Ertiga</text><text class="qt" x="946" y="332" style="text-anchor:end">8:30</text><text class="qs" x="688" y="352">Engine bay · Plate ABC 1234</text>
+<rect class="pp" x="688" y="360" width="56" height="16" rx="8"></rect><text class="ppt" x="716" y="372" style="text-anchor:middle">Paid</text>
+<rect class="vsp" x="888" y="44" width="100" height="22" rx="11"></rect><text class="vspt" x="938" y="59">Sample data</text>
+</svg></div><h3 style="margin: 18px 0 4px; font-size: 20px; line-height: 1.3; color: #0B1220">Staff queue and check-in</h3><p style="margin: 0; color: #4B5563; font-size: 15px">Every car moves from Waiting to In progress to Done, with payment status on each card. Online bookings land here too.</p></div>
+<div class="va"><div class="va-frame"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" role="img" aria-label="Custom app screen (sample data)" style="width:100%;height:auto;display:block;font-family:Inter, Arial, sans-serif">
+<rect class="vbg" x="0" y="0" width="1000" height="620" rx="10"></rect>
+<rect class="vbar" x="0" y="0" width="1000" height="34" rx="10"></rect><rect class="vbar" x="0" y="20" width="1000" height="14"></rect>
+<circle class="d1" cx="18" cy="17" r="5"></circle><circle class="d2" cx="34" cy="17" r="5"></circle><circle class="d3" cx="50" cy="17" r="5"></circle>
+<rect class="vurl" x="330.0" y="8" width="340" height="18" rx="9"></rect><text class="vurlt" x="500.0" y="21">admin.yourbusiness.com/reports</text>
+<rect class="ap" x="0" y="34" width="1000" height="50"></rect><text class="aph" x="28" y="65">Shop POS</text>
+<text class="tb0t" x="179.5" y="64" style="text-anchor:middle">Queue</text>
+<text class="tb0t" x="258.5" y="64" style="text-anchor:middle">Detailing</text>
+<text class="tb0t" x="372.5" y="64" style="text-anchor:middle">Online bookings</text>
+<text class="tb0t" x="483.0" y="64" style="text-anchor:middle">Check-in</text>
+<text class="tb0t" x="569.0" y="64" style="text-anchor:middle">Expenses</text>
+<rect class="tb1" x="615" y="47" width="73" height="26" rx="13"></rect>
+<text class="tb1t" x="651.5" y="64" style="text-anchor:middle">Reports</text>
+<rect class="pn2" x="28" y="100" width="600" height="300" rx="10"></rect><text class="ph2" x="46" y="128">Sales this week</text><text class="ps2" x="610" y="128" style="text-anchor:end">Paid jobs only</text>
+<rect class="bar" x="70" y="262" width="44" height="98" rx="5"></rect><text class="ax" x="92" y="380" style="text-anchor:middle">Mon</text><text class="bv" x="92" y="254" style="text-anchor:middle">$820</text>
+<rect class="bar" x="148" y="248" width="44" height="112" rx="5"></rect><text class="ax" x="170" y="380" style="text-anchor:middle">Tue</text><text class="bv" x="170" y="240" style="text-anchor:middle">$940</text>
+<rect class="bar" x="226" y="270" width="44" height="90" rx="5"></rect><text class="ax" x="248" y="380" style="text-anchor:middle">Wed</text><text class="bv" x="248" y="262" style="text-anchor:middle">$760</text>
+<rect class="bar" x="304" y="229" width="44" height="131" rx="5"></rect><text class="ax" x="326" y="380" style="text-anchor:middle">Thu</text><text class="bv" x="326" y="221" style="text-anchor:middle">$1,100</text>
+<rect class="bar" x="382" y="203" width="44" height="157" rx="5"></rect><text class="ax" x="404" y="380" style="text-anchor:middle">Fri</text><text class="bv" x="404" y="195" style="text-anchor:middle">$1,320</text>
+<rect class="bar" x="460" y="160" width="44" height="200" rx="5"></rect><text class="ax" x="482" y="380" style="text-anchor:middle">Sat</text><text class="bv" x="482" y="152" style="text-anchor:middle">$1,680</text>
+<rect class="bar" x="538" y="212" width="44" height="148" rx="5"></rect><text class="ax" x="560" y="380" style="text-anchor:middle">Sun</text><text class="bv" x="560" y="204" style="text-anchor:middle">$1,240</text>
+<rect class="pn2" x="644" y="100" width="328" height="300" rx="10"></rect><text class="ph2" x="662" y="128">Top services</text>
+<text class="svn" x="662" y="156">Wash + vacuum</text><text class="ps2" x="954" y="156" style="text-anchor:end">62 jobs</text><rect class="trk" x="662" y="166" width="292" height="10" rx="5"></rect><rect class="bar" x="662" y="166" width="292" height="10" rx="5"></rect>
+<text class="svn" x="662" y="214">Interior detail</text><text class="ps2" x="954" y="214" style="text-anchor:end">21 jobs</text><rect class="trk" x="662" y="224" width="292" height="10" rx="5"></rect><rect class="bar" x="662" y="224" width="131" height="10" rx="5"></rect>
+<text class="svn" x="662" y="272">Engine bay</text><text class="ps2" x="954" y="272" style="text-anchor:end">14 jobs</text><rect class="trk" x="662" y="282" width="292" height="10" rx="5"></rect><rect class="bar" x="662" y="282" width="93" height="10" rx="5"></rect>
+<text class="svn" x="662" y="330">Ceramic coating</text><text class="ps2" x="954" y="330" style="text-anchor:end">6 jobs</text><rect class="trk" x="662" y="340" width="292" height="10" rx="5"></rect><rect class="bar" x="662" y="340" width="58" height="10" rx="5"></rect>
+<rect class="pn2" x="28" y="416" width="472" height="184" rx="10"></rect><text class="ph2" x="46" y="444">Expenses today</text>
+<text class="svn" x="46" y="474">Soap and chemicals</text><text class="svp" x="482" y="474" style="text-anchor:end">$42</text><line class="sml2" x1="46" y1="484" x2="482" y2="484"></line>
+<text class="svn" x="46" y="504">Microfiber towels</text><text class="svp" x="482" y="504" style="text-anchor:end">$18</text><line class="sml2" x1="46" y1="514" x2="482" y2="514"></line>
+<text class="svn" x="46" y="534">Staff meals</text><text class="svp" x="482" y="534" style="text-anchor:end">$25</text><line class="sml2" x1="46" y1="544" x2="482" y2="544"></line>
+<text class="svn" x="46" y="564">Water bill share</text><text class="svp" x="482" y="564" style="text-anchor:end">$12</text><line class="sml2" x1="46" y1="574" x2="482" y2="574"></line>
+<rect class="pn2" x="516" y="416" width="456" height="184" rx="10"></rect><text class="ph2" x="534" y="444">Cash on hand</text>
+<text class="svn" x="534" y="476">Cash sales</text><text class="svp" x="954" y="476" style="text-anchor:end">$1,040</text>
+<text class="svn" x="534" y="504">Less expenses</text><text class="svp" x="954" y="504" style="text-anchor:end">−$97</text>
+<text class="svn" x="534" y="532">Less change fund</text><text class="svp" x="954" y="532" style="text-anchor:end">−$83</text>
+<line class="sml2" x1="534" y1="552" x2="954" y2="552"></line><text class="ph2" x="534" y="580">Expected in drawer</text><text class="kpv" x="954" y="582" style="text-anchor:end">$860</text>
+<rect class="vsp" x="888" y="44" width="100" height="22" rx="11"></rect><text class="vspt" x="938" y="59">Sample data</text>
+</svg></div><h3 style="margin: 18px 0 4px; font-size: 20px; line-height: 1.3; color: #0B1220">Owner reports</h3><p style="margin: 0; color: #4B5563; font-size: 15px">Daily sales, top services, expenses and the expected cash in the drawer, so the owner can check the shop from anywhere.</p></div>
+</div>
+</div>
+</section>
+
+<section id="services" style="background: #F3F4F7" class="sys"><div style="max-width: 1180px; margin: 0 auto; padding: 80px 32px">
+<p style="margin: 0 0 10px; font-size: 14px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #D52B1E">What I can do for you</p>
+<h2 style="margin: 0 0 40px; font-size: clamp(30px, 3.6vw, 44px); line-height: 1.1">Services</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px">
+<div style="background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 18px; padding: 26px"><h3 style="margin: 0 0 8px; font-size: 20px">GoHighLevel setup &amp; cleanup</h3><p style="margin: 0; color: #4B5563; font-size: 15px">Pipelines, calendars, forms, tags, smart lists and workflows set up right, or untangled if they've grown messy.</p></div>
+<div style="background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 18px; padding: 26px"><h3 style="margin: 0 0 8px; font-size: 20px">Lead follow-up automation</h3><p style="margin: 0; color: #4B5563; font-size: 15px">Fast replies to new leads, SMS and email nurture, booking reminders and no-show follow-ups.</p></div>
+<div style="background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 18px; padding: 26px"><h3 style="margin: 0 0 8px; font-size: 20px">Integrations</h3><p style="margin: 0; color: #4B5563; font-size: 15px">Zapier, Make and webhooks to connect GHL with ClickUp, Slack, Google Sheets, Shopify and Calendly.</p></div>
+<div style="background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 18px; padding: 26px"><h3 style="margin: 0 0 8px; font-size: 20px">AI agents &amp; assistants</h3><p style="margin: 0; color: #4B5563; font-size: 15px">AI that answers customers, clears ticket queues, drafts follow-ups and writes reports, with clear rules and human checks.</p></div>
+<div style="background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 18px; padding: 26px"><h3 style="margin: 0 0 8px; font-size: 20px">Website development</h3><p style="margin: 0; color: #4B5563; font-size: 15px">Fast, mobile-friendly websites and landing pages, connected to your CRM so every form fill lands in your pipeline.</p></div>
+<div style="background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 18px; padding: 26px"><h3 style="margin: 0 0 8px; font-size: 20px">Custom apps &amp; dashboards</h3><p style="margin: 0; color: #4B5563; font-size: 15px">When off-the-shelf tools don't fit: booking pages, POS, portals and owner dashboards built from scratch.</p></div>
+<div style="background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 18px; padding: 26px"><h3 style="margin: 0 0 8px; font-size: 20px">Process mapping &amp; SOPs</h3><p style="margin: 0; color: #4B5563; font-size: 15px">I map how work flows today, find the bottlenecks, and write SOPs your team will actually follow.</p></div>
+</div>
+
+<h2 style="margin: 72px 0 32px; font-size: clamp(26px, 3vw, 36px); line-height: 1.1">How I work</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px">
+<div style="border-top: 3px solid #D52B1E; padding-top: 16px"><div style="font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800; font-size: 18px; color: #0B1220">1. Map</div><p style="margin: 6px 0 0; color: #4B5563; font-size: 15px">A call to learn how leads, jobs and tasks move through your business today.</p></div>
+<div style="border-top: 3px solid #D52B1E; padding-top: 16px"><div style="font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800; font-size: 18px; color: #0B1220">2. Build</div><p style="margin: 6px 0 0; color: #4B5563; font-size: 15px">I set up the pipelines, workflows and integrations, and test every path.</p></div>
+<div style="border-top: 3px solid #D52B1E; padding-top: 16px"><div style="font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800; font-size: 18px; color: #0B1220">3. Train</div><p style="margin: 6px 0 0; color: #4B5563; font-size: 15px">Your team gets a walkthrough and simple SOPs so the system gets used.</p></div>
+<div style="border-top: 3px solid #D52B1E; padding-top: 16px"><div style="font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800; font-size: 18px; color: #0B1220">4. Improve</div><p style="margin: 6px 0 0; color: #4B5563; font-size: 15px">I watch the numbers and fix what slows down, so results keep getting better.</p></div>
+</div>
+</div>
 </section>
 
 <!-- TOOLS -->
@@ -386,20 +1211,6 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
   </div>
 </section>
 
-<!-- SYSTEMS BAND -->
-<section>
-  <div class="wrap">
-    <div class="band">
-      <div>
-        <div class="eyebrow" style="color:#FF8A80">Systems &amp; automation</div>
-        <h2>Want to see the systems I build?</h2>
-        <p>CRM pipelines, follow-up workflows, AI agents, process maps and custom apps, with real examples from teams I've run.</p>
-      </div>
-      <a class="btn btn-red" href="/systems/">See my systems work</a>
-    </div>
-  </div>
-</section>
-
 <!-- PROOF -->
 <section class="tint proof">
   <div class="wrap">
@@ -408,9 +1219,9 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
       <h2>See it for yourself</h2>
     </div>
     <div class="grid3">
-      <a class="card" href="https://drive.google.com/file/d/1X02ALpccSUmawNvydPAuLTMJQqRwp5gy/view"><div class="icon">▶</div><h3>Client testimonial</h3><p>Hear from someone I've worked with.</p></a>
-      <a class="card" href="https://drive.google.com/file/d/1CFic5wlTrBZuzFX2hHF4XeCnqsX_2cQP/view"><div class="icon">CV</div><h3>Resume</h3><p>My full work history and skills.</p></a>
-      <a class="card" href="https://drive.google.com/file/d/1ayOl8ODjnHZShcm-S-vzv3mgSEZHdc8Q/view"><div class="icon">SOP</div><h3>Sample SOP</h3><p>How I document a process so anyone can run it.</p></a>
+      <a class="ec-card" href="https://drive.google.com/file/d/1X02ALpccSUmawNvydPAuLTMJQqRwp5gy/view"><div class="icon">▶</div><h3>Client testimonial</h3><p>Hear from someone I've worked with.</p></a>
+      <a class="ec-card" href="https://drive.google.com/file/d/1CFic5wlTrBZuzFX2hHF4XeCnqsX_2cQP/view"><div class="icon">CV</div><h3>Resume</h3><p>My full work history and skills.</p></a>
+      <a class="ec-card" href="https://drive.google.com/file/d/1ayOl8ODjnHZShcm-S-vzv3mgSEZHdc8Q/view"><div class="icon">SOP</div><h3>Sample SOP</h3><p>How I document a process so anyone can run it.</p></a>
     </div>
   </div>
 </section>
@@ -422,9 +1233,9 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
     <h2>Need someone to run your operations?</h2>
     <p>Whether you need a COO, a Director of Operations or a right hand to take the day-to-day off your plate, let's have a quick call and see if we're a fit.</p>
     <div class="ctas">
-      <a class="btn btn-red" href="https://wa.me/639774979623">Message me on WhatsApp</a>
-      <a class="btn btn-blue" href="https://calendly.com/eugene-econlinesolutions/30min">Book a 30-minute call</a>
-      <a class="btn btn-ghost" href="mailto:eugenemosescruz@gmail.com">Email me</a>
+      <a class="ec-btn ec-btn-red" href="https://wa.me/639774979623">Message me on WhatsApp</a>
+      <a class="ec-btn ec-btn-blue" href="https://calendly.com/eugene-econlinesolutions/30min">Book a 30-minute call</a>
+      <a class="ec-btn ec-btn-ghost" href="mailto:eugenemosescruz@gmail.com">Email me</a>
     </div>
   </div>
 </section>
@@ -434,7 +1245,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
 <footer>
   <div class="wrap">
     <span>© 2026 Eugene Cruz · Pampanga, Philippines</span>
-    <span><a href="/systems/">Systems</a> · <a href="https://wa.me/639774979623">WhatsApp</a> · <a href="mailto:eugenemosescruz@gmail.com">Email</a></span>
+    <span><a href="#work">Systems</a> · <a href="https://wa.me/639774979623">WhatsApp</a> · <a href="mailto:eugenemosescruz@gmail.com">Email</a></span>
   </div>
 </footer>
 
